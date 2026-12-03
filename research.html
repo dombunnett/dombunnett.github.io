@@ -83,6 +83,7 @@ footer { color: #777; font-size: 0.88em; margin: 40px 0 24px; }
                     <p><a href="#moduli">Moduli and invariant theory</a> &middot; <a href="#toric">Toric geometry and lattice polytopes</a> &middot; <a href="#computational">Computational and tropical geometry</a> &middot; <a href="#thesis">Thesis</a> &middot; <a href="#talks">Talks</a></p>
 
                     <h4 id="moduli">Moduli and invariant theory</h4>
+                    <p>Much of my work is about constructing moduli spaces of varieties using geometric invariant theory. Looking for direct presentations via hypersurfaces in weighted projective spaces and toric varieties, one meets automorphism groups that are typically non-reductive, so the classical theory does not apply directly, and this leads to basic questions in non-reductive invariant theory, such as finite generation of rings of invariants. I keep a growing collection of examples in the <a href="/zoo/">Zoo</a>.</p>
                     <ul>
                         <li class="paper">
                             Hilbert&ndash;Mumford criteria for hypersurfaces<br>
@@ -107,11 +108,20 @@ footer { color: #777; font-size: 0.88em; margin: 40px 0 24px; }
                     </ul>
 
                     <h4 id="toric">Toric geometry and lattice polytopes</h4>
+                    <p>A lattice polytope determines a projective toric variety together with an ample line bundle, and properties of the embedding it defines &mdash; very ampleness, projective normality &mdash; become combinatorial properties of the polytope. Weighted projective spaces correspond to simplices. Our work looked at which line bundles on weighted projective spaces give embeddings, and when those embeddings are projectively normal.</p>
                     <ul>
                         <li class="paper">
                             <a href="https://projectdiderot.com/papers/eb30852c-6089-45c4-95da-d97fe109b12b">Non-normal very ample lattice simplices corresponding to genuine weighted projective spaces</a><br>
                             with Fabi&aacute;n Levic&aacute;n and ChatGPT (Sol 6.2), <i>preprint</i><br>
                             <a href="https://github.com/iZafiro/non-normal-very-ample-latice-simplices">Lean verification and OSCAR code</a> confirming the counterexample
+                            <details>
+                                <summary>concrete wps embedded non-normally</summary>
+                                <p>Both are eleven-dimensional, and in both the line bundle O(d) is very ample but not normally generated: it fails in degree two.</p>
+                                <ol>
+                                    <li>P(7436429, 111546435, 74364290, 44618574, 152490, 31870410, 20281170, 11741730, 43890, 17160990, 13123110, 9699690), with d = 669278610.</li>
+                                    <li>P(9376367, 140645505, 93763670, 56258202, 214890, 40184430, 25571910, 16546530, 39270, 21637770, 14804790, 9699690), with d = 843873030.</li>
+                                </ol>
+                            </details>
                         </li>
                         <li class="paper">
                             <a href="https://arxiv.org/abs/2510.05076">Embeddings of weighted projective spaces</a><br>
@@ -120,6 +130,7 @@ footer { color: #777; font-size: 0.88em; margin: 40px 0 24px; }
                     </ul>
 
                     <h4 id="computational">Computational and tropical geometry</h4>
+                    <p>Work in computational algebraic geometry, including tropical moduli spaces and discriminants.</p>
                     <ul>
                         <li class="paper">
                             <a href="https://dl.acm.org/doi/abs/10.1145/3597066.3597093">Generalised Cone Complexes and tropical moduli in polymake</a><br>
