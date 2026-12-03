@@ -4,7 +4,7 @@ $font-family-sans-serif: 'Inconsolata', monospace;
 $font-family-monospace: 'Inconsolata', monospace;
 $body-bg: #f8f8f8;
 $body-color: #222;
-$link-color: darkblue;
+$link-color: #1f5f6b;
 $link-decoration: none;
 $link-hover-decoration: underline;
 $font-size-root: 16px;
@@ -29,12 +29,12 @@ $headings-color: #222;
   flex-wrap: wrap;
 }
 .myDiv a:link, .myDiv a:visited { color: white; text-decoration: none; }
-.myDiv a:hover { color: yellow; text-decoration: underline; }
+.myDiv a:hover { color: #b8dcd6; text-decoration: underline; }
 
 // Links, as on the main site
-main a:link { color: darkblue; text-decoration: none; }
-main a:visited { color: #666; }
-main a:hover { color: yellow; text-decoration: underline; }
+main a:link { color: #1f5f6b; text-decoration: none; }
+main a:visited { color: #1f5f6b; }
+main a:hover { color: #0f3d45; text-decoration: underline; }
 
 // The nav bar sits flush with the top of the page, as on the main site
 body { padding-top: 0 !important; }

@@ -33,11 +33,10 @@ body {
     padding: 12px 0;
     flex-wrap: wrap;
 }
-a:link { color: darkblue; background-color: transparent; text-decoration: none; }
-a:visited { color: #666; background-color: transparent; text-decoration: none; }
-a:hover { color: yellow; background-color: transparent; text-decoration: underline; }
+a:link, a:visited { color: #1f5f6b; background-color: transparent; text-decoration: none; }
+a:hover, a:focus { color: #0f3d45; background-color: transparent; text-decoration: underline; }
 .myDiv a:link, .myDiv a:visited { color: white; }
-.myDiv a:hover { color: yellow; }
+.myDiv a:hover, .myDiv a:focus { color: #b8dcd6; }
 h2 {
     font-size: 1.4rem;
     font-weight: 700;
@@ -81,7 +80,7 @@ a.post-card, a.post-card:visited {
 }
 a.post-card:hover { color: #222; text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,0.12); transform: translateY(-2px); }
 .post-card-meta { display: block; font-size: 13px; color: #777; }
-.post-card-title { display: block; font-size: 1.15rem; font-weight: 700; margin: 4px 0 6px; color: darkblue; }
+.post-card-title { display: block; font-size: 1.15rem; font-weight: 700; margin: 4px 0 6px; color: #1f5f6b; }
 .post-card-summary { display: block; color: #555; }
 @media (max-width: 700px) {
     .trough-hero { flex-direction: column; align-items: stretch; }
