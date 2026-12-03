@@ -9,7 +9,7 @@ local function nav(home, zoo)
     { "Research", home .. "research.html" },
     { "Zoo", zoo },
     { "Teaching", home .. "teaching.html" },
-    { "Research development", home .. "outreach.html" },
+    { "Research development", home .. "development.html" },
     { "Writing", home .. "writing.html" },
     { "The Trough", home .. "trough/" },
   }
