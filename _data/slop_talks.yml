@@ -21,7 +21,8 @@
 #   outcome: >
 #     For past talks: a sentence or two on what was found.
 
-- date:
+- date: 2026-12-10
+  room: "MA 366"
   speaker: Dominic Bunnett
   affiliation: TU Berlin
   title: Michałek’s AI-generated proof of Oda’s conjecture for smooth lattice polytopes in dimension 3
