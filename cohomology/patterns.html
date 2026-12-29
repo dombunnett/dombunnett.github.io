@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<!-- Written by build.py. Edit data/families.json or content/, not this file. -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Dominic Bunnett">
+  <meta name="description" content="Poincaré polynomials, blowups and generating functions compared across families of Fano varieties.">
+  <title>Patterns · Cohomology of Moduli Spaces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=STIX+Two+Text:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap top">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">✳</span> Cohomology of Moduli Spaces</a>
+    <nav aria-label="Catalogue"><a href="del-pezzo.html">Del Pezzo surfaces</a><a href="cubics.html">Cubic hypersurfaces</a><a href="patterns.html" aria-current="page">Patterns</a></nav>
+  </div>
+</header>
+<main id="main">
+<header class="entry-hero">
+  <div class="wrap">
+    <div><p class="eyebrow">Across the families · working draft</p><h1>Patterns</h1><p class="entry-meta">Poincaré polynomials, blowups and generating functions side by side</p></div>
+    <span class="mini-orbit"><svg class="planet" viewBox="-48 -48 96 96" aria-hidden="true"><g transform="translate(0 0)"><defs><radialGradient id="g25" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#ffe3b8"/><stop offset=".5" stop-color="#e39a5b"/><stop offset="1" stop-color="#7a3b4d"/></radialGradient><clipPath id="c25"><circle r="26"/></clipPath></defs><circle r="26" fill="url(#g25)"/><g clip-path="url(#c25)"><path d="M-26.0 -13.0Q0 -7.3 26.0 -13.0" stroke="#7a3b4d" stroke-opacity=".28" stroke-width="2.6" fill="none"/><path d="M-26.0 -2.6Q0 3.1 26.0 -2.6" stroke="#7a3b4d" stroke-opacity=".28" stroke-width="5.2" fill="none"/><path d="M-26.0 9.4Q0 15.1 26.0 9.4" stroke="#7a3b4d" stroke-opacity=".28" stroke-width="3.1" fill="none"/></g></g></svg><svg class="planet" viewBox="-48 -48 96 96" aria-hidden="true"><g transform="translate(0 0)"><defs><radialGradient id="g26" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#efe4ff"/><stop offset=".5" stop-color="#b394f2"/><stop offset="1" stop-color="#4d3190"/></radialGradient><clipPath id="c26"><circle r="26"/></clipPath></defs><path d="M-45.5 0A45.5 13.0 0 0 1 45.5 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="2.3"/><circle r="26" fill="url(#g26)"/><g clip-path="url(#c26)"></g><path d="M-45.5 0A45.5 13.0 0 0 0 45.5 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="2.3"/></g></svg><svg class="planet" viewBox="-48 -48 96 96" aria-hidden="true"><g transform="translate(0 0)"><defs><radialGradient id="g27" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#ffd0c0"/><stop offset=".5" stop-color="#f0806c"/><stop offset="1" stop-color="#7b2a5c"/></radialGradient><clipPath id="c27"><circle r="26"/></clipPath></defs><circle r="26" fill="url(#g27)"/><g clip-path="url(#c27)"><circle cx="-11.7" cy="7.8" r="5.2" fill="#7b2a5c" fill-opacity=".25"/><circle cx="9.1" cy="-11.7" r="3.9" fill="#7b2a5c" fill-opacity=".25"/><circle cx="11.7" cy="10.4" r="6.8" fill="#7b2a5c" fill-opacity=".25"/><circle cx="-5.2" cy="-15.6" r="2.6" fill="#7b2a5c" fill-opacity=".25"/></g></g></svg><svg class="planet" viewBox="-48 -48 96 96" aria-hidden="true"><g transform="translate(0 0)"><defs><radialGradient id="g28" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#fffaf0"/><stop offset=".5" stop-color="#e4d3c0"/><stop offset="1" stop-color="#7d6590"/></radialGradient><clipPath id="c28"><circle r="26"/></clipPath></defs><circle r="26" fill="url(#g28)"/><g clip-path="url(#c28)"><path d="M-26.0 3.9Q0 13.0 26.0 3.9V26.0H-26.0Z" fill="#7d6590" fill-opacity=".28"/></g></g></svg><svg class="planet" viewBox="-48 -48 96 96" aria-hidden="true"><g transform="translate(0 0)"><defs><radialGradient id="g29" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#e2fbff"/><stop offset=".5" stop-color="#4fb3c9"/><stop offset="1" stop-color="#1c3f73"/></radialGradient><clipPath id="c29"><circle r="26"/></clipPath></defs><path d="M-41.6 0A41.6 11.9 0 0 1 41.6 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="1.3"/><path d="M-48.1 0A48.1 13.8 0 0 1 48.1 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="1.8"/><circle r="26" fill="url(#g29)"/><g clip-path="url(#c29)"><path d="M-26.0 -14.3Q0 -6.5 26.0 -14.3" stroke="#e2fbff" stroke-opacity=".3" stroke-width="2.1" fill="none"/><path d="M-26.0 3.9Q0 11.7 26.0 3.9" stroke="#e2fbff" stroke-opacity=".3" stroke-width="3.6" fill="none"/></g><path d="M-41.6 0A41.6 11.9 0 0 0 41.6 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="1.3"/><path d="M-48.1 0A48.1 13.8 0 0 0 48.1 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="1.8"/></g></svg></span>
+  </div>
+  <div class="wrap credits-wrap"><section class="credits" aria-labelledby="credits-h"><h2 id="credits-h">Whose work this is</h2><ul><li><strong><span class="who">Frances Kirwan</span></strong><span>the method, and the Betti numbers of unordered points on a line</span></li><li><strong><span class="who">Alexander Beilinson</span>, <span class="who">Joseph Bernstein</span>, <span class="who">Pierre Deligne</span> and <span class="who">Ofer Gabber</span></strong><span>the decomposition theorem, behind the blowup rule</span></li><li><strong><span class="who">Dominic Bunnett</span></strong><span>degree one</span></li><li><strong><span class="who">Kenneth Ascher</span> and <span class="who">Donggun Lee</span></strong><span>degree two</span></li><li><strong><span class="who">Sebastian Casalaina-Martin</span>, <span class="who">Samuel Grushevsky</span>, <span class="who">Klaus Hulek</span> and <span class="who">Radu Laza</span></strong><span>cubic surfaces and cubic threefolds</span></li></ul></section></div>
+</header>
+<div class="wrap entry-grid wide">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#compact">Compact spaces side by side</a></li><li><a href="#blowups">Replacing a point by a divisor</a></li><li><a href="#binary">Points on a line, and a generating function</a></li><li><a href="#stable">Classes of stable loci</a></li><li><a href="#stacks">Stacks and their good moduli spaces</a></li></ol></nav>
+  <article class="entry" id="patterns">
+<p>This page compares results across all the families. The tables of compact spaces and blowups are filled from the same data as the family pages, and the page is only written when the arithmetic in them is consistent. As everywhere, coefficients are rational.</p>
+<section aria-labelledby="compact-h" id="compact">
+<h3 id="compact-h">Compact spaces side by side</h3>
+<p>Betti numbers are in even degrees, starting from degree 0, and odd degrees vanish. They are intersection Betti numbers for GIT quotients, K-moduli spaces and the spaces marked as such, and ordinary Betti numbers for the rest. The number of entries is one more than the dimension.</p>
+<div class="table-wrap">
+<table class="betti">
+<caption>Ordered by moduli dimension</caption>
+<thead><tr><th scope="col">Family member</th><th scope="col">Space</th><th scope="col">Dimension</th><th scope="col">Betti numbers</th><th scope="col">Euler</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="degree-4.html">Del Pezzo surfaces of degree four</a></th><td>K-moduli: <span class="math">ℙ(1, 2, 3)</span></td><td>2</td><td class="nums">1, 1, 1</td><td>3</td><td><span class="status published">published</span> space, <span class="status deduction">deduction</span> for Betti numbers</td></tr>
+<tr><th scope="row"><a href="degree-3.html">Del Pezzo surfaces of degree three</a></th><td>K-moduli: <span class="math">ℙ(1, 2, 3, 4, 5)</span></td><td>4</td><td class="nums">1, 1, 1, 1, 1</td><td>5</td><td><span class="status published">published</span></td></tr>
+<tr><th scope="row"><a href="degree-3.html">Del Pezzo surfaces of degree three</a></th><td>Other: Kirwan blowup; toroidal model; Naruki quotient</td><td>4</td><td class="nums">1, 2, 2, 2, 1</td><td>8</td><td><span class="status published">published</span></td></tr>
+<tr><th scope="row"><a href="degree-2.html">Del Pezzo surfaces of degree two</a></th><td>K-moduli: <span class="math"><i>P</i><sup>K</sup></span></td><td>6</td><td class="nums">1, 2, 3, 5, 3, 2, 1</td><td>17</td><td><span class="status preprint">preprint</span></td></tr>
+<tr><th scope="row"><a href="degree-2.html">Del Pezzo surfaces of degree two</a></th><td>GIT quotient: plane quartics</td><td>6</td><td class="nums">1, 1, 2, 3, 2, 1, 1</td><td>11</td><td><span class="status preprint">preprint</span></td></tr>
+<tr><th scope="row"><a href="degree-2.html">Del Pezzo surfaces of degree two</a></th><td>Other: <span class="math">𝒫̂</span>, resolving the flip from <span class="math"><i>P</i><sup>K</sup></span> to Hacking’s space</td><td>6</td><td class="nums">1, 3, 5, 7, 5, 3, 1</td><td>25</td><td><span class="status preprint">preprint</span></td></tr>
+<tr><th scope="row"><a href="degree-2.html">Del Pezzo surfaces of degree two</a></th><td>Other: Hacking’s space of stable pairs</td><td>6</td><td class="nums">1, 2, 4, 5, 4, 2, 1</td><td>19</td><td><span class="status preprint">preprint</span></td></tr>
+<tr><th scope="row"><a href="degree-1.html">Del Pezzo surfaces of degree one</a></th><td>K-moduli: <span class="math"><i>M</i></span></td><td>8</td><td class="nums">1, 2, 3, 4, 4, 4, 3, 2, 1</td><td>24</td><td><span class="status preprint">preprint</span></td></tr>
+<tr><th scope="row"><a href="degree-1.html">Del Pezzo surfaces of degree one</a></th><td>GIT quotient: <span class="math"><i>W</i></span>, Miranda’s quotient</td><td>8</td><td class="nums">1, 1, 2, 2, 2, 2, 2, 1, 1</td><td>14</td><td><span class="status preprint">preprint</span></td></tr>
+<tr><th scope="row"><a href="degree-1.html">Del Pezzo surfaces of degree one</a></th><td>Other: Kirwan desingularisation of <span class="math"><i>W</i></span></td><td>8</td><td class="nums">1, 2, 4, 5, 6, 5, 4, 2, 1</td><td>30</td><td><span class="status preprint">preprint</span></td></tr>
+<tr><th scope="row"><a href="cubic-threefolds.html">Cubic threefolds</a></th><td>K-moduli: <span class="math"><i>M</i><sup>GIT</sup></span></td><td>10</td><td class="nums">1, 1, 2, 3, 4, 5, 4, 3, 2, 1, 1</td><td>27</td><td><span class="status published">published</span></td></tr>
+<tr><th scope="row"><a href="cubic-threefolds.html">Cubic threefolds</a></th><td>Other: blowup <span class="math"><i>M̂</i></span> of the chordal cubic point, intersection cohomology</td><td>10</td><td class="nums">1, 2, 3, 5, 6, 8, 6, 5, 3, 2, 1</td><td>42</td><td><span class="status published">published</span></td></tr>
+<tr><th scope="row"><a href="cubic-threefolds.html">Cubic threefolds</a></th><td>Other: Baily–Borel <span class="math">(ℬ/Γ)<sup>*</sup></span>, intersection cohomology</td><td>10</td><td class="nums">1, 2, 3, 5, 6, 7, 6, 5, 3, 2, 1</td><td>41</td><td><span class="status published">published</span></td></tr>
+<tr><th scope="row"><a href="cubic-threefolds.html">Cubic threefolds</a></th><td>Other: Kirwan blowup <span class="math"><i>M</i><sup>K</sup></span>; toroidal model</td><td>10</td><td class="nums">1, 4, 6, 10, 13, 15, 13, 10, 6, 4, 1</td><td>83</td><td><span class="status published">published</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section aria-labelledby="blowups-h" id="blowups">
+<h3 id="blowups-h">Replacing a point by a divisor</h3>
+<p>When a point is replaced by a divisor <span class="math"><i>E</i></span>, the change in intersection Betti numbers is read off from the lower half of <span class="math"><i>I</i><i>H</i>(<i>E</i>)</span>, shifted by one place and completed by duality. The reason is given in the <a href="degree-3.html#dp3-question">degree-three entry</a>, with its hypotheses. In the degree-one case the numbers fit, and the local form at the point has not been checked.</p>
+<div class="table-wrap">
+<table class="betti">
+<caption>Exceptional divisor and change, even degrees</caption>
+<thead><tr><th scope="col">Modification</th><th scope="col">divisor, from degree 0</th><th scope="col">change, from degree 2</th><th scope="col">Entry</th></tr></thead>
+<tbody>
+<tr><th scope="row">degree one, wall at <span class="math"><i>c</i></span> = 1/3</th><td class="nums">1, 1, 2, 2, 2, 2, 1, 1</td><td class="nums">1, 1, 2, 2, 2, 1, 1</td><td><a href="degree-1.html#dp1-question">degree one</a></td></tr>
+<tr><th scope="row">degree two, double conic</th><td class="nums">1, 1, 2, 2, 1, 1</td><td class="nums">1, 1, 2, 1, 1</td><td><a href="degree-2.html#dp2-question">degree two</a></td></tr>
+<tr><th scope="row">degree three, <span class="math">3<i>A</i><sub>2</sub></span> point</th><td class="nums">1, 1, 1, 1</td><td class="nums">1, 1, 1</td><td><a href="degree-3.html#dp3-question">degree three</a></td></tr>
+<tr><th scope="row">cubic threefolds, chordal cubic</th><td class="nums">1, 1, 2, 2, 3, 3, 2, 2, 1, 1</td><td class="nums">1, 1, 2, 2, 3, 2, 2, 1, 1</td><td><a href="cubic-threefolds.html#ct-models">threefolds</a></td></tr>
+<tr><th scope="row">cubic threefolds, <span class="math">3<i>D</i><sub>4</sub></span> cusp</th><td class="nums">1, 1, 2, 3, 3, 3, 3, 2, 1, 1</td><td class="nums">1, 1, 2, 3, 3, 3, 2, 1, 1</td><td><a href="cubic-threefolds.html#ct-models">threefolds</a></td></tr>
+<tr><th scope="row">cubic threefolds, <span class="math">2<i>A</i><sub>5</sub></span> cusp</th><td class="nums">1, 2, 3, 4, 5, 5, 4, 3, 2, 1</td><td class="nums">1, 2, 3, 4, 5, 4, 3, 2, 1</td><td><a href="cubic-threefolds.html#ct-models">threefolds</a></td></tr>
+</tbody>
+</table>
+</div>
+<p>The two cusp rows together account for the difference between the Baily–Borel and toroidal models of cubic threefolds.</p>
+</section>
+<section aria-labelledby="binary-h" id="binary">
+<h3 id="binary-h">Points on a line, and a generating function</h3>
+<p>Two of these divisors are GIT quotients of binary forms. The double conic in degree two is replaced by the space of eight unordered points on <span class="math">ℙ<sup>1</sup></span>, and the chordal cubic threefold by the space of twelve. Write <span class="math"><i>q</i> = <i>t</i><sup>2</sup></span> and let <span class="math"><i>B</i><sub><i>n</i></sub></span> be the GIT quotient of <span class="math"><i>n</i></span> unordered points. The intersection Betti numbers of these quotients are Kirwan’s, from <a href="https://doi.org/10.1215/S0012-7094-89-05804-3">her 1989 paper</a>. That paper was not read here. It is cited for eight points by <a href="https://arxiv.org/abs/2211.00052">Hulek and Maeda, Theorem 5.1</a>, and for twelve by <a href="https://arxiv.org/abs/1904.08728">Casalaina-Martin, Grushevsky, Hulek and Laza, Proposition 5.4</a>. For <span class="math"><i>n</i> = 4<i>m</i></span> the polynomials can be written as a product:</p>
+<p class="formula"><span class="math"><i>I</i><i>P</i>(<i>B</i><sub>4<i>m</i></sub>) = (1 + <i>q</i>)(1 + <i>q</i><sup>2</sup> + <i>q</i><sup>4</sup> + ⋯ + <i>q</i><sup>2<i>m</i>−2</sup>)<sup>2</sup></span></p>
+<p>So <span class="math"><i>B</i><sub>8</sub></span> gives <span class="math">(1 + <i>q</i>)(1 + <i>q</i><sup>2</sup>)<sup>2</sup></span> and <span class="math"><i>B</i><sub>12</sub></span> gives <span class="math">(1 + <i>q</i>)(1 + <i>q</i><sup>2</sup> + <i>q</i><sup>4</sup>)<sup>2</sup></span>. Summing over <span class="math"><i>m</i> ≥ 1</span> gives a rational function:</p>
+<p class="formula"><span class="math">∑ <i>I</i><i>P</i>(<i>B</i><sub>4<i>m</i></sub>) <i>x</i><sup><i>m</i></sup> = <i>x</i>(1 + <i>q</i>)(1 + <i>q</i><sup>2</sup><i>x</i>)/((1 − <i>x</i>)(1 − <i>q</i><sup>2</sup><i>x</i>)(1 − <i>q</i><sup>4</sup><i>x</i>))</span></p>
+<p><span class="status deduction">deduction</span> The product form and the generating function were written out for this catalogue and rest on Kirwan’s stratification of binary forms. No earlier statement in this form was found, but the search was not exhaustive. Below the middle degree the Betti numbers are 1, 1, 2, 2, 3, 3 and so on, and duality gives the rest. It was checked by computer for <span class="math"><i>m</i></span> up to 5.</p>
+<p class="exploratory"><strong>Exploratory.</strong> The stalk of the intersection complex at the point that is blown up is <span class="math">1 + <i>q</i><sup>2</sup></span> for the double conic and <span class="math">1 + <i>q</i><sup>2</sup> + <i>q</i><sup>4</sup></span> for the chordal cubic, one of the squared factors in each case. The same stalks occur along the curves of strictly polystable points through those two points.</p>
+</section>
+<section aria-labelledby="stable-h" id="stable">
+<h3 id="stable-h">Classes of stable loci</h3>
+<p>These are classes with compact supports, where <span class="math"><i>q</i></span> is the class of the affine line. All are deductions made for the catalogue.</p>
+<div class="table-wrap">
+<table class="betti">
+<caption>Stable loci, compactly supported <span class="status deduction">deduction</span></caption>
+<thead><tr><th scope="col">Family member</th><th scope="col">Class</th><th scope="col">Euler</th><th scope="col">Boundary</th><th scope="col">Source</th></tr></thead>
+<tbody>
+<tr><th scope="row">degree one, GIT stable</th><td><span class="math"><i>q</i><sup>2</sup> + <i>q</i><sup>3</sup> + 2<i>q</i><sup>4</sup> + 2<i>q</i><sup>5</sup> + 2<i>q</i><sup>6</sup> + <i>q</i><sup>7</sup> + <i>q</i><sup>8</sup></span></td><td>10</td><td>a curve <span class="math">ℙ<sup>1</sup></span></td><td><a href="compare.html#dp-deduced">derivation</a></td></tr>
+<tr><th scope="row">degree two, K-stable</th><td><span class="math"><i>q</i> + 2<i>q</i><sup>2</sup> + 4<i>q</i><sup>3</sup> + 3<i>q</i><sup>4</sup> + 2<i>q</i><sup>5</sup> + <i>q</i><sup>6</sup></span></td><td>13</td><td>a curve <span class="math">ℙ<sup>1</sup></span></td><td><a href="compare.html#dp-deduced">derivation</a></td></tr>
+<tr><th scope="row">degree three</th><td><span class="math"><i>q</i> + <i>q</i><sup>2</sup> + <i>q</i><sup>3</sup> + <i>q</i><sup>4</sup></span></td><td>4</td><td>a point</td><td><a href="degree-3.html#dp3-stable">entry</a></td></tr>
+<tr><th scope="row">degree four</th><td><span class="math"><i>q</i><sup>2</sup></span></td><td>1</td><td>a rational curve</td><td><a href="degree-4.html#dp4-stable">entry</a></td></tr>
+<tr><th scope="row">cubic threefolds</th><td><span class="math">−1 + <i>q</i><sup>3</sup> + 3<i>q</i><sup>4</sup> + 4<i>q</i><sup>5</sup> + 4<i>q</i><sup>6</sup> + 3<i>q</i><sup>7</sup> + 2<i>q</i><sup>8</sup> + <i>q</i><sup>9</sup> + <i>q</i><sup>10</sup></span></td><td>18</td><td>a curve <span class="math">ℙ<sup>1</sup></span> and a point</td><td><a href="cubic-threefolds.html#ct-stable">entry</a></td></tr>
+</tbody>
+</table>
+</div>
+<p>The constant term is one minus the number of connected components of the strictly polystable locus. Cubic threefolds are the only row where that locus is disconnected.</p>
+</section>
+<section aria-labelledby="stacks-h" id="stacks">
+<h3 id="stacks-h">Stacks and their good moduli spaces</h3>
+<p>The Poincaré series of the semistable stack minus the intersection polynomial of its good moduli space measures the infinite stabilisers.</p>
+<div class="table-wrap">
+<table class="betti">
+<caption>Stack series minus intersection polynomial</caption>
+<thead><tr><th scope="col">Stack</th><th scope="col">Difference</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="degree-1.html#dp1-kirwan">degree one, GIT</a></th><td><span class="math"><i>t</i><sup>8</sup>/(1 − <i>t</i><sup>2</sup>)</span></td><td><span class="status preprint">preprint</span></td></tr>
+<tr><th scope="row"><a href="degree-2.html#dp2-compact">degree two, K-moduli of pairs</a></th><td><span class="math"><i>t</i><sup>8</sup>/(1 − <i>t</i><sup>2</sup>)</span></td><td><span class="status preprint">preprint</span></td></tr>
+<tr><th scope="row"><a href="degree-3.html#dp3-stack">degree three</a></th><td><span class="math">1/((1 − <i>t</i><sup>4</sup>)(1 − <i>t</i><sup>6</sup>)) − 1</span></td><td><span class="status deduction">deduction</span></td></tr>
+<tr><th scope="row"><a href="cubic-threefolds.html#ct-stack">cubic threefolds</a></th><td><span class="math"><i>t</i><sup>8</sup>(1 + <i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> − <i>t</i><sup>8</sup> − <i>t</i><sup>10</sup> − <i>t</i><sup>12</sup>)/((1 − <i>t</i><sup>4</sup>)(1 − <i>t</i><sup>6</sup>))</span></td><td><span class="status deduction">deduction</span></td></tr>
+</tbody>
+</table>
+</div>
+<p>The denominator <span class="math">(1 − <i>t</i><sup>4</sup>)(1 − <i>t</i><sup>6</sup>)</span> appears twice for the same reason. The <span class="math">3<i>A</i><sub>2</sub></span> cubic surface and the <span class="math">3<i>D</i><sub>4</sub></span> cubic threefold both have a two-dimensional torus as stabiliser, with three coordinates permuted by <span class="math"><i>S</i><sub>3</sub></span>.</p>
+</section>
+  </article>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>Dominic Bunnett · draft of December 2026</span>
+    <nav aria-label="Site"><a href="../index.html">Home</a><a href="../research.html">Research</a><a href="../trough/">The Trough</a></nav>
+  </div>
+</footer>
+</body>
+</html>

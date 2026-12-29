@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<!-- Written by build.py. Edit data/families.json or content/, not this file. -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Dominic Bunnett">
+  <meta name="description" content="Del Pezzo surfaces of degree four: rational cohomology of the moduli spaces, with sources and derivations.">
+  <title>Del Pezzo surfaces of degree four · Cohomology of Moduli Spaces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=STIX+Two+Text:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap top">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">✳</span> Cohomology of Moduli Spaces</a>
+    <nav aria-label="Catalogue"><a href="del-pezzo.html" aria-current="true">Del Pezzo surfaces</a><a href="cubics.html">Cubic hypersurfaces</a><a href="patterns.html">Patterns</a></nav>
+  </div>
+</header>
+<main id="main">
+<header class="entry-hero">
+  <div class="wrap">
+    <div><p class="eyebrow"><a href="del-pezzo.html">Del Pezzo surfaces</a></p><h1>Del Pezzo surfaces of degree four</h1><p class="entry-meta">Fano dimension 2 · moduli dimension 2 · over ℂ · rational coefficients</p><nav class="degs" aria-label="Del Pezzo surfaces"><span class="degs-label" aria-hidden="true">Degree</span><a class="deg-link" href="degree-1.html"><span class="vh">Degree </span>1</a><a class="deg-link" href="degree-2.html"><span class="vh">Degree </span>2</a><a class="deg-link" href="degree-3.html"><span class="vh">Degree </span>3</a><a class="deg-link" href="degree-4.html" aria-current=page><span class="vh">Degree </span>4</a><a class="deg-all" href="compare.html">Compare</a></nav></div>
+    <svg class="planet" viewBox="-48 -48 96 96" aria-hidden="true"><g transform="translate(0 0)"><defs><radialGradient id="g46" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#fffaf0"/><stop offset=".5" stop-color="#e4d3c0"/><stop offset="1" stop-color="#7d6590"/></radialGradient><clipPath id="c46"><circle r="26"/></clipPath></defs><circle r="26" fill="url(#g46)"/><g clip-path="url(#c46)"><path d="M-26.0 3.9Q0 13.0 26.0 3.9V26.0H-26.0Z" fill="#7d6590" fill-opacity=".28"/></g></g></svg>
+  </div>
+  <div class="wrap credits-wrap"><section class="credits" aria-labelledby="credits-h"><h2 id="credits-h">Whose work this is</h2><ul><li><strong><span class="who">David Glynn</span></strong><span>counted five points in general position over finite fields <span class="credit-year">1988</span></span></li><li><strong><span class="who">Toshiki Mabuchi</span> and <span class="who">Shigeru Mukai</span></strong><span>stability of pencils of quadrics, and the first proof that GIT is K-moduli <span class="credit-year">1993</span></span></li><li><strong><span class="who">Yuji Odaka</span>, <span class="who">Cristiano Spotti</span> and <span class="who">Song Sun</span></strong><span>a second proof, and the identification with ℙ(1, 2, 3) <span class="credit-year">2016</span></span></li><li><strong><span class="who">Ronno Das</span> and <span class="who">Ben O’Connor</span></strong><span>cohomology of the marked smooth locus, at the same time as Bergvall and Gounelas <span class="credit-year">2019</span></span></li><li><strong><span class="who">Olof Bergvall</span> and <span class="who">Frank Gounelas</span></strong><span>cohomology of the marked smooth locus, with its symmetries <span class="credit-year">2019</span></span></li></ul></section></div>
+</header>
+<div class="wrap entry-grid">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#dp4-family">Family and markings</a></li><li><a href="#dp4-marked">Marked smooth locus</a></li><li><a href="#dp4-smooth">Unmarked smooth locus</a></li><li><a href="#dp4-compact">The compact model</a></li><li><a href="#dp4-stable">Stable and strictly polystable loci</a></li><li><a href="#dp4-marked-compact">The marked compactification</a></li><li><a href="#dp4-question">Comparison with the other degrees</a></li><li><a href="#dp4-sources">Sources</a></li></ol></nav>
+  <article class="entry" id="del-pezzo-4">
+<dl aria-label="Family fields" class="spec">
+<dt>Object</dt><dd>smooth del Pezzo surface <span class="math"><i>S</i></span> with <span class="math"><i>K</i><sub><i>S</i></sub><sup>2</sup> = 4</span></dd>
+<dt>Dimension</dt><dd>2 (moduli dimension 26 − 24 = 2)</dd>
+<dt>Constructions</dt><dd>intersection of two quadrics in <span class="math">ℙ<sup>4</sup></span>; blowup of <span class="math">ℙ<sup>2</sup></span> in five points; binary quintics; GIT of pencils; K-moduli</dd>
+<dt>Results</dt><dd><a href="#dp4-marked">marked smooth locus</a>; <a href="#dp4-smooth">unmarked smooth locus</a>; <a href="#dp4-compact">K-moduli space</a>; <a href="#dp4-stable">stable and strictly polystable loci</a>; <a href="#dp4-marked-compact">marked compactification</a></dd>
+</dl>
+<section aria-labelledby="dp4-family-h" id="dp4-family">
+<h3 id="dp4-family-h">Family and markings</h3>
+<p>The anticanonical map embeds <span class="math"><i>S</i></span> in <span class="math">ℙ<sup>4</sup></span> as the base locus of a pencil of quadrics <span class="math"><i>u</i><i>Q</i><sub>0</sub> + <i>v</i><i>Q</i><sub>1</sub></span>. The singular members of the pencil are the roots of the binary quintic <span class="math">det(<i>u</i><i>Q</i><sub>0</sub> + <i>v</i><i>Q</i><sub>1</sub>)</span>. For smooth <span class="math"><i>S</i></span> the five roots are distinct, and they determine <span class="math"><i>S</i></span> up to isomorphism, because the two quadrics can be diagonalised together. The unmarked space is therefore the space of five unordered points on <span class="math">ℙ<sup>1</sup></span>, which is <span class="math"><i>M</i><sub>0,5</sub>/<i>S</i><sub>5</sub></span>.</p>
+<p>Equivalently, <span class="math"><i>S</i></span> is the blowup of <span class="math">ℙ<sup>2</sup></span> in five points, no three on a line. The marked space <span class="math">𝒟<sub>4</sub></span> is the space of five such ordered points modulo <span class="math">PGL<sub>3</sub></span>. The Weyl group <span class="math"><i>W</i>(<i>D</i><sub>5</sub>)</span> acts on it through <span class="math"><i>S</i><sub>5</sub></span>, because its normal subgroup <span class="math">(ℤ/2)<sup>4</sup></span> is the automorphism group of a general surface (<a href="https://arxiv.org/abs/1904.10249">Bergvall and Gounelas, Remark 3.6</a>).</p>
+</section>
+<section aria-labelledby="dp4-marked-h" id="dp4-marked">
+<h3 id="dp4-marked-h">Marked smooth locus</h3>
+<div class="result">
+<div class="result-label">Rational Poincaré polynomial</div>
+<p class="formula math"><i>P</i><sub><i>t</i></sub>(𝒟<sub>4</sub>) = 1 + 5<i>t</i> + 6<i>t</i><sup>2</sup> = (1 + 2<i>t</i>)(1 + 3<i>t</i>)</p><span aria-label="Betti numbers in degrees from 0 to 2: 1, 5, 6" class="sky" role="img"><span class="col"><span class="bar" style="--h:0.167"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:0.833"></span><span class="n">5</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">6</span></span></span>
+<dl class="fields">
+<dt>Locus</dt><dd>smooth</dd>
+<dt>Marking</dt><dd>geometric marking</dd>
+<dt>Space</dt><dd>coarse moduli space, isomorphic to <span class="math"><i>M</i><sub>0,5</sub></span></dd>
+<dt>Invariant</dt><dd>ordinary cohomology, with its action of <span class="math"><i>W</i>(<i>D</i><sub>5</sub>)</span></dd>
+<dt>Status</dt><dd><span class="status published">published</span> · point counts re-derived for this entry</dd>
+<dt>Source</dt><dd>Bergvall and Gounelas, <a href="https://arxiv.org/abs/1904.10249">Theorem 1.3 and Table 2</a>. Das and O’Connor computed the <span class="math"><i>S</i><sub>5</sub></span>-equivariant counts <a href="https://arxiv.org/abs/1904.11409">at the same time</a>, and Glynn (1988) had the count without the group action</dd>
+</dl>
+</div>
+<details class="working"><summary>How it is computed</summary><p> Four of the points can be moved to a fixed frame. The fifth then lies in the plane without the six lines through pairs of the four, and the Orlik–Solomon formula gives the polynomial. Each cohomology group is an irreducible representation of <span class="math"><i>S</i><sub>5</sub></span>: the trivial one, the five-dimensional one of the partition [3, 2], and the six-dimensional one of [3, 1, 1].</p></details>
+<details class="working"><summary>Point count</summary><p> The count is <span class="math">(<i>q</i> − 2)(<i>q</i> − 3)</span>. Enumeration over <span class="math">𝔽<sub><i>p</i></sub></span> for <span class="math"><i>p</i> = 5, 7, 11, 13</span> gives 6, 20, 72 and 110, as this predicts.</p></details>
+</section>
+<section aria-labelledby="dp4-smooth-h" id="dp4-smooth">
+<h3 id="dp4-smooth-h">Unmarked smooth locus</h3>
+<div class="result">
+<div class="result-label">Rational Poincaré polynomial</div>
+<p class="formula math"><i>P</i><sub><i>t</i></sub>(𝒟<sub>4</sub>/<i>S</i><sub>5</sub>) = 1</p>
+<dl class="fields">
+<dt>Locus</dt><dd>smooth</dd>
+<dt>Marking</dt><dd>unmarked</dd>
+<dt>Space</dt><dd>coarse moduli space (equal to the stack rationally)</dd>
+<dt>Invariant</dt><dd>ordinary cohomology</dd>
+<dt>Status</dt><dd><span class="status deduction">deduction</span> from a published result</dd>
+<dt>Source</dt><dd>invariants in Bergvall and Gounelas, <a href="https://arxiv.org/abs/1904.10249">Theorem 1.3</a></dd>
+</dl>
+</div>
+<p>The representations in degrees 1 and 2 are irreducible and not trivial, so they have no invariants. The matching point count is <span class="math"><i>q</i><sup>2</sup></span>. It comes out both from averaging the <span class="math"><i>S</i><sub>5</sub></span>-equivariant counts in their Table 1 and from counting binary quintics with distinct roots, <span class="math">(<i>q</i><sup>5</sup> − <i>q</i><sup>3</sup>)/(<i>q</i><sup>3</sup> − <i>q</i>) = <i>q</i><sup>2</sup></span>.</p>
+</section>
+<section aria-labelledby="dp4-compact-h" id="dp4-compact">
+<h3 id="dp4-compact-h">The compact model</h3>
+<p>Mabuchi and Mukai describe the GIT of pencils of quadrics in <span class="math">ℙ<sup>4</sup></span>. An intersection of two quadrics is stable when it is smooth and semistable when it has at most <span class="math"><i>A</i><sub>1</sub></span> singularities. It is polystable when the two quadrics can be diagonalised together and no three of the five roots coincide. The polystable surfaces are the smooth ones and those with exactly two or four <span class="math"><i>A</i><sub>1</sub></span> singularities.</p>
+<ol class="chain">
+<li>This GIT quotient is the K-moduli (Gromov–Hausdorff) compactification <span class="math"><i>M</i></span>. Mabuchi and Mukai proved this in 1993, and Odaka, Spotti and Sun gave a slightly different proof (<a href="https://arxiv.org/abs/1210.0858">Theorems 4.1 and 4.2</a>). <span class="status published">published</span></li>
+<li>Taking the five roots identifies <span class="math"><i>M</i></span> with the GIT quotient of binary quintics, whose invariants give <span class="math"><i>M</i> ≅ ℙ(1, 2, 3)</span> (<a href="https://arxiv.org/abs/1210.0858">§4.1</a>). <span class="status published">published</span></li>
+<li>The singular surfaces form a curve in <span class="math"><i>M</i></span>, where two roots coincide. One point of the curve has two pairs of equal roots. It is the toric surface <span class="math"><i>x</i><sub>0</sub><i>x</i><sub>1</sub> = <i>x</i><sub>2</sub><sup>2</sup> = <i>x</i><sub>3</sub><i>x</i><sub>4</sub></span> with four <span class="math"><i>A</i><sub>1</sub></span> singularities.</li>
+</ol>
+<div class="result">
+<div class="result-label">Rational Poincaré polynomial</div>
+<p class="formula math"><i>P</i><sub><i>t</i></sub>(<i>M</i>) = <i>IP</i><sub><i>t</i></sub>(<i>M</i>) = 1 + <i>t</i><sup>2</sup> + <i>t</i><sup>4</sup></p><span aria-label="Betti numbers in even degrees from 0 to 4: 1, 1, 1" class="sky" role="img"><span class="col"><span class="bar" style="--h:1"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">1</span></span></span>
+<dl class="fields">
+<dt>Locus</dt><dd>compactification (K-moduli; contains the smooth locus as an open subset)</dd>
+<dt>Marking</dt><dd>unmarked</dd>
+<dt>Space</dt><dd>good moduli space of K-polystable degree-four del Pezzo surfaces</dd>
+<dt>Invariant</dt><dd>ordinary and intersection cohomology, which agree because <span class="math"><i>M</i></span> has finite quotient singularities; Euler characteristic 3</dd>
+<dt>Status</dt><dd>the isomorphism <span class="math"><i>M</i> ≅ ℙ(1, 2, 3)</span> is <span class="status published">published</span>; the Betti numbers are a <span class="status deduction">deduction</span> from it, since every weighted projective plane has the rational cohomology of <span class="math">ℙ<sup>2</sup></span></dd>
+<dt>Source</dt><dd>Odaka, Spotti and Sun, <a href="https://arxiv.org/abs/1210.0858">§4.1, after Theorem 4.1</a>, J. Differential Geom. 102 (2016), 127–172, building on Mabuchi and Mukai (1993)</dd>
+</dl>
+</div>
+<details class="working"><summary>Check from binary quintics</summary><p> The degree is odd, so every semistable quintic is stable and the quotient has the equivariant cohomology of the semistable locus. The unstable quintics have a root of multiplicity 3, 4 or 5, in codimensions 2, 3 and 4. Kirwan’s formula gives</p><p class="formula math">(1 + <i>t</i><sup>2</sup> + ⋯ + <i>t</i><sup>10</sup>)/(1 − <i>t</i><sup>4</sup>) − (<i>t</i><sup>4</sup> + <i>t</i><sup>6</sup> + <i>t</i><sup>8</sup>)/(1 − <i>t</i><sup>2</sup>) = 1 + <i>t</i><sup>2</sup> + <i>t</i><sup>4</sup></p></details>
+
+<p><strong>Coarse spaces and stacks.</strong> The two GIT problems have the same quotient variety, but their stacks differ. A pencil whose quintic has a double root is strictly semistable, and its polystable model has a positive-dimensional stabiliser. The quintic itself has a finite one. The polynomial above is for the variety <span class="math"><i>M</i></span>, and this entry does not compute the cohomology of the K-moduli stack.</p>
+</section>
+<section aria-labelledby="dp4-stable-h" id="dp4-stable">
+<h3 id="dp4-stable-h">Stable and strictly polystable loci</h3>
+<p>The stable surfaces are exactly the smooth ones, so the stable locus has the rational cohomology of a point. The strictly polystable surfaces form its complement, the discriminant <span class="math"><i>z</i><sub>1</sub><sup>2</sup> = 128<i>z</i><sub>2</sub></span> in <span class="math">ℙ(1, 2, 3)</span> (<a href="https://arxiv.org/abs/1210.0858">Odaka, Spotti and Sun, §4.1</a>). Solving for <span class="math"><i>z</i><sub>2</sub></span> identifies it with <span class="math">ℙ(1, 3)</span>, a rational curve with polynomial <span class="math">1 + <i>t</i><sup>2</sup></span>. A general point has two <span class="math"><i>A</i><sub>1</sub></span> singularities and a stabiliser of rank one. One point has four <span class="math"><i>A</i><sub>1</sub></span> singularities and a stabiliser of rank two. <span class="status deduction">deduction</span></p>
+</section>
+<section aria-labelledby="dp4-marked-compact-h" id="dp4-marked-compact">
+<h3 id="dp4-marked-compact-h">The marked compactification</h3>
+<p><strong>Marked compactification: <span class="math">1 + 5<i>t</i><sup>2</sup> + <i>t</i><sup>4</sup></span>.</strong> <span class="status deduction">deduction</span> The marked space is <span class="math"><i>M</i><sub>0,5</sub></span>. The GIT quotient of five ordered points on <span class="math">ℙ<sup>1</sup></span>, with equal weights, is <span class="math"><i>M</i>̄<sub>0,5</sub></span>, the del Pezzo surface of degree five. Its quotient by <span class="math"><i>S</i><sub>5</sub></span> is the binary-quintic space <span class="math"><i>M</i></span>. As a check, <span class="math"><i>S</i><sub>5</sub></span> acts on the five-dimensional <span class="math"><i>H</i><sup>2</sup></span> as the sum of the trivial representation and an irreducible one of dimension four, so the invariants are <span class="math">1 + <i>t</i><sup>2</sup> + <i>t</i><sup>4</sup></span>.</p>
+</section>
+<section aria-labelledby="dp4-question-h" id="dp4-question">
+<h3 id="dp4-question-h">Comparison with the other degrees</h3>
+<p class="question">Here K-moduli and GIT agree from the start, so there is no wall crossing to set beside degrees one and two. In degrees three and four the K-moduli space is a weighted projective space and the smooth unmarked locus has the rational cohomology of a point. A natural next computation is the stack of semistable pencils, whose strictly polystable locus is a curve with one special point.</p>
+</section>
+<section aria-labelledby="dp4-sources-h" id="dp4-sources">
+<h3 id="dp4-sources-h">Sources</h3>
+<ol class="sources">
+<li>O. Bergvall, F. Gounelas, <a href="https://arxiv.org/abs/1904.10249">Cohomology of moduli spaces of del Pezzo surfaces</a>, arXiv:1904.10249v3, to appear in Math. Nachr. according to arXiv. Used: Theorem 1.3, Tables 1 and 2, Remark 3.6. <span class="status published">published</span></li>
+<li>Y. Odaka, C. Spotti, S. Sun, <a href="https://arxiv.org/abs/1210.0858">Compact moduli spaces of del Pezzo surfaces and Kähler–Einstein metrics</a>, J. Differential Geom. 102 (2016), 127–172. Used: Theorems 4.1 and 4.2, §4.1. <span class="status published">published</span></li>
+<li>T. Mabuchi, S. Mukai, Stability and Einstein–Kähler metric of a quartic del Pezzo surface, in <i>Einstein Metrics and Yang–Mills Connections</i> (1993). Used only as cited in source 2. <span class="status published">published</span></li>
+<li>R. Das, B. O’Connor, <a href="https://arxiv.org/abs/1904.11409">Configurations of noncollinear points in the projective plane</a> (2019). Cited for priority as reported in source 1. <span class="status published">published</span></li>
+<li>D. G. Glynn, Rings of geometries II, J. Combin. Theory Ser. A 49 (1988), 26–66. Cited for priority as reported in source 1. <span class="status published">published</span></li>
+</ol>
+
+</section>
+  <nav class="pager" aria-label="Entries"><a href="degree-3.html"><span>Previous</span>Degree three</a><a href="compare.html"><span>Next</span>Compare by degree</a></nav>
+  </article>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>Dominic Bunnett · draft of December 2026</span>
+    <nav aria-label="Site"><a href="../index.html">Home</a><a href="../research.html">Research</a><a href="../trough/">The Trough</a></nav>
+  </div>
+</footer>
+</body>
+</html>

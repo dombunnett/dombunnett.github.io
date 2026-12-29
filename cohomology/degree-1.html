@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<!-- Written by build.py. Edit data/families.json or content/, not this file. -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Dominic Bunnett">
+  <meta name="description" content="Del Pezzo surfaces of degree one: rational cohomology of the moduli spaces, with sources and derivations.">
+  <title>Del Pezzo surfaces of degree one · Cohomology of Moduli Spaces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=STIX+Two+Text:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap top">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">✳</span> Cohomology of Moduli Spaces</a>
+    <nav aria-label="Catalogue"><a href="del-pezzo.html" aria-current="true">Del Pezzo surfaces</a><a href="cubics.html">Cubic hypersurfaces</a><a href="patterns.html">Patterns</a></nav>
+  </div>
+</header>
+<main id="main">
+<header class="entry-hero">
+  <div class="wrap">
+    <div><p class="eyebrow"><a href="del-pezzo.html">Del Pezzo surfaces</a></p><h1>Del Pezzo surfaces of degree one</h1><p class="entry-meta">Fano dimension 2 · moduli dimension 8 · over ℂ · rational coefficients</p><nav class="degs" aria-label="Del Pezzo surfaces"><span class="degs-label" aria-hidden="true">Degree</span><a class="deg-link" href="degree-1.html" aria-current=page><span class="vh">Degree </span>1</a><a class="deg-link" href="degree-2.html"><span class="vh">Degree </span>2</a><a class="deg-link" href="degree-3.html"><span class="vh">Degree </span>3</a><a class="deg-link" href="degree-4.html"><span class="vh">Degree </span>4</a><a class="deg-all" href="compare.html">Compare</a></nav></div>
+    <svg class="planet" viewBox="-48 -48 96 96" aria-hidden="true"><g transform="translate(0 0)"><defs><radialGradient id="g43" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#ffe3b8"/><stop offset=".5" stop-color="#e39a5b"/><stop offset="1" stop-color="#7a3b4d"/></radialGradient><clipPath id="c43"><circle r="26"/></clipPath></defs><circle r="26" fill="url(#g43)"/><g clip-path="url(#c43)"><path d="M-26.0 -13.0Q0 -7.3 26.0 -13.0" stroke="#7a3b4d" stroke-opacity=".28" stroke-width="2.6" fill="none"/><path d="M-26.0 -2.6Q0 3.1 26.0 -2.6" stroke="#7a3b4d" stroke-opacity=".28" stroke-width="5.2" fill="none"/><path d="M-26.0 9.4Q0 15.1 26.0 9.4" stroke="#7a3b4d" stroke-opacity=".28" stroke-width="3.1" fill="none"/></g></g></svg>
+  </div>
+  <div class="wrap credits-wrap"><section class="credits" aria-labelledby="credits-h"><h2 id="credits-h">Whose work this is</h2><ul><li><strong><span class="who">Rick Miranda</span></strong><span>built the GIT quotient, as a moduli space of rational elliptic surfaces <span class="credit-year">1981</span></span></li><li><strong><span class="who">Frances Kirwan</span></strong><span>the method for the cohomology of GIT quotients <span class="credit-year">1984–86</span></span></li><li><strong><span class="who">Orsola Tommasi</span></strong><span>cohomology of the smooth locus, as genus-four curves on a quadric cone <span class="credit-year">2005</span></span></li><li><strong><span class="who">Yuji Odaka</span>, <span class="who">Cristiano Spotti</span> and <span class="who">Song Sun</span></strong><span>built the K-moduli compactification <span class="credit-year">2016</span></span></li><li><strong><span class="who">Kenneth Ascher</span>, <span class="who">Kristin DeVleming</span>, <span class="who">Hongyu Luo</span>, <span class="who">Yuchen Liu</span> and <span class="who">Junyan Zhao</span></strong><span>the wall crossing from GIT to K-moduli <span class="credit-year">2026</span></span></li><li><strong><span class="who">Dominic Bunnett</span></strong><span>intersection cohomology of the GIT quotient and of K-moduli; cohomology of the desingularisation and the stack <span class="credit-year">2026</span></span></li></ul></section></div>
+</header>
+<div class="wrap entry-grid">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#dp1-family">Family and smooth locus</a></li><li><a href="#dp1-git">The GIT quotient</a></li><li><a href="#dp1-kirwan">Partial desingularisation and quotient stack</a></li><li><a href="#dp1-compact">Crossing the wall to K-moduli</a></li><li><a href="#dp1-question">Comparison with degree two</a></li><li><a href="#dp1-sources">Sources</a></li></ol></nav>
+  <article class="entry" id="del-pezzo-1">
+<dl aria-label="Family fields" class="spec">
+<dt>Object</dt><dd>smooth del Pezzo surface <span class="math"><i>S</i></span> with <span class="math"><i>K</i><sub><i>S</i></sub><sup>2</sup> = 1</span></dd>
+<dt>Dimension</dt><dd>2 (moduli dimension 12 − 1 − 3 = 8)</dd>
+<dt>Constructions</dt><dd>sextics in <span class="math">ℙ(1, 1, 2, 3)</span>; double cover of the quadric cone <span class="math"><i>C</i> = ℙ(1, 1, 2)</span>; GIT of pairs of binary forms; K-moduli of pairs <span class="math">(<i>C</i>, <i>c</i><i>R</i>)</span></dd>
+<dt>Results</dt><dd><a href="#dp1-family">smooth locus, ordinary cohomology</a>; <a href="#dp1-git">GIT quotient, intersection cohomology</a>; <a href="#dp1-kirwan">its partial desingularisation and quotient stack</a>; <a href="#dp1-compact">K-moduli space, intersection cohomology</a></dd>
+</dl>
+<section aria-labelledby="dp1-family-h" id="dp1-family">
+<h3 id="dp1-family-h">Family and smooth locus</h3>
+<p>A smooth del Pezzo surface of degree one is a sextic <span class="math"><i>w</i><sup>2</sup> = <i>z</i><sup>3</sup> + <i>f</i><sub>4</sub>(<i>x</i>, <i>y</i>)<i>z</i> + <i>f</i><sub>6</sub>(<i>x</i>, <i>y</i>)</span> in <span class="math">ℙ(1, 1, 2, 3)</span>, where <span class="math"><i>f</i><sub>4</sub></span> and <span class="math"><i>f</i><sub>6</sub></span> are binary forms of degrees 4 and 6. Projection to the first three coordinates makes <span class="math"><i>S</i></span> a double cover of the quadric cone <span class="math"><i>C</i></span>, branched at the vertex and along the genus-four curve <span class="math"><i>R</i></span> given by <span class="math"><i>z</i><sup>3</sup> + <i>f</i><sub>4</sub><i>z</i> + <i>f</i><sub>6</sub> = 0</span>. Blowing up the base point of the anticanonical pencil gives a rational elliptic surface with section.</p>
+<p>The branch curve identifies the coarse space of smooth unmarked surfaces with the space of smooth genus-four curves on a quadric cone. Its rational cohomology is that of a point (<a href="https://arxiv.org/abs/math/0312055">Tommasi, Theorem 1.3</a>). <span class="status published">published</span></p>
+</section>
+<section aria-labelledby="dp1-git-h" id="dp1-git">
+<h3 id="dp1-git-h">The GIT quotient</h3>
+<p>Miranda’s quotient is <span class="math"><i>W</i> = ℙ(2<sup>5</sup>, 3<sup>7</sup>) // SL<sub>2</sub></span>, where the coefficients of <span class="math"><i>f</i><sub>4</sub></span> and <span class="math"><i>f</i><sub>6</sub></span> have weights 2 and 3. A pair is stable when no point of <span class="math">ℙ<sup>1</sup></span> is a root of <span class="math"><i>f</i><sub>4</sub></span> of order at least 2 and of <span class="math"><i>f</i><sub>6</sub></span> of order at least 3. The strictly polystable pairs <span class="math">(<i>a</i><i>Q</i><sup>2</sup>, <i>b</i><i>Q</i><sup>3</sup>)</span> with <span class="math"><i>Q</i> = <i>x</i><i>y</i></span> form a curve <span class="math"><i>L</i> ≅ ℙ<sup>1</sup></span>. The same space is the K-moduli space of pairs <span class="math">(<i>C</i>, <i>c</i><i>R</i>)</span> for <span class="math">1/6 &lt; <i>c</i> &lt; 1/3</span>.</p>
+<div class="result">
+<div class="result-label">Rational intersection Poincaré polynomial</div>
+<p class="formula math"><i>I</i><i>P</i><sub><i>t</i></sub>(<i>W</i>) = 1 + <i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> + 2<i>t</i><sup>6</sup> + 2<i>t</i><sup>8</sup> + 2<i>t</i><sup>10</sup> + 2<i>t</i><sup>12</sup> + <i>t</i><sup>14</sup> + <i>t</i><sup>16</sup></p><span aria-label="Betti numbers in even degrees from 0 to 16: 1, 1, 2, 2, 2, 2, 2, 1, 1" class="sky" role="img"><span class="col"><span class="bar" style="--h:0.5"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:0.5"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:0.5"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:0.5"></span><span class="n">1</span></span></span>
+<dl class="fields">
+<dt>Locus</dt><dd>compactification (GIT)</dd>
+<dt>Marking</dt><dd>unmarked</dd>
+<dt>Space</dt><dd>good moduli space of the stack of semistable sextics on <span class="math">ℙ(1, 1, 2)</span></dd>
+<dt>Invariant</dt><dd>rational intersection cohomology, middle perversity; Euler characteristic 14</dd>
+<dt>Status</dt><dd><span class="status preprint">preprint</span> · arithmetic re-derived for this entry</dd>
+<dt>Source</dt><dd>Bunnett, <a href="https://arxiv.org/abs/2612.45104">Theorems 1.1 and 2.6</a>, arXiv:2612.45104v1 (December 2026), not yet refereed</dd>
+</dl>
+</div>
+<p><strong>A reductive presentation.</strong> The automorphism group of <span class="math"><i>C</i></span> is not reductive. Its unipotent radical acts by translations <span class="math"><i>z</i> ↦ <i>z</i> + <i>h</i>(<i>x</i>, <i>y</i>)</span>, and completing the cube gives a slice for that action. For a suitable linearisation the semistable quotient stack of sextics on <span class="math"><i>C</i></span> is therefore the quotient of the semistable pairs <span class="math">(<i>f</i><sub>4</sub>, <i>f</i><sub>6</sub>)</span> by <span class="math">PGL<sub>2</sub> × 𝔾<sub><i>m</i></sub></span>, with good moduli space <span class="math"><i>W</i></span>. This is a case of a statement for hypersurfaces of degree <span class="math"><i>m</i><i>b</i></span> in <span class="math">ℙ(1<sup><i>n</i></sup>, <i>b</i>)</span> (Theorem 2.1).</p>
+<h3 id="dp1-kirwan">Partial desingularisation and quotient stack</h3>
+<p>Up to conjugacy the only positive-dimensional connected stabiliser is the diagonal torus, so Kirwan’s method needs one blow-up, along the orbits over <span class="math"><i>L</i></span>. Write <span class="math">π : <i>K</i> → <i>W</i></span> for the resulting partial desingularisation. The normal weights at a point of <span class="math"><i>L</i></span> are <span class="math">0, ±1, ±2, ±2, ±3</span>, and an involution exchanges the positive and negative parts. After taking its invariants, every fibre of <span class="math">π</span> over <span class="math"><i>L</i></span> has Poincaré polynomial</p>
+<p class="formula math"><i>B</i>(<i>t</i>) = ∑<sub>0≤<i>i</i>≤<i>j</i>≤3</sub> <i>t</i><sup>2(<i>i</i>+<i>j</i>)</sup> = 1 + <i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> + 2<i>t</i><sup>6</sup> + 2<i>t</i><sup>8</sup> + <i>t</i><sup>10</sup> + <i>t</i><sup>12</sup></p>
+<div class="table-wrap">
+<table class="betti">
+<caption>Ordinary rational cohomology (odd degrees vanish) <span class="status preprint">preprint</span></caption>
+<thead><tr><th scope="col">Space</th><th scope="col">Poincaré series</th><th scope="col">Source</th></tr></thead>
+<tbody>
+<tr><th scope="row">desingularisation <span class="math"><i>K</i></span></th><td><span class="math">1 + 2<i>t</i><sup>2</sup> + 4<i>t</i><sup>4</sup> + 5<i>t</i><sup>6</sup> + 6<i>t</i><sup>8</sup> + 5<i>t</i><sup>10</sup> + 4<i>t</i><sup>12</sup> + 2<i>t</i><sup>14</sup> + <i>t</i><sup>16</sup></span></td><td>Theorem 2.6</td></tr>
+<tr><th scope="row">quotient stack <span class="math">𝒲</span></th><td><span class="math"><i>I</i><i>P</i><sub><i>t</i></sub>(<i>W</i>) + <i>t</i><sup>8</sup>/(1 − <i>t</i><sup>2</sup>)</span></td><td>Corollary 2.7</td></tr>
+</tbody>
+</table>
+</div>
+<details class="working"><summary>Calculation behind it</summary><p> Four unstable strata, of codimensions 6, 7, 8 and 9, are removed from the punctured cone of pairs. This gives the stack series <span class="math">(1 + <i>t</i><sup>2</sup> + ⋯ + <i>t</i><sup>22</sup>)/(1 − <i>t</i><sup>4</sup>) − <i>t</i><sup>12</sup>(1 + <i>t</i><sup>2</sup> + ⋯ + <i>t</i><sup>8</sup>)/(1 − <i>t</i><sup>2</sup>)</span>. The blow-up adds <span class="math">(1 + <i>t</i><sup>2</sup>)(<i>B</i> − 1/(1 − <i>t</i><sup>4</sup>))</span>, which gives <span class="math"><i>K</i></span>. Passing back down to <span class="math"><i>W</i></span> subtracts <span class="math">(1 + <i>t</i><sup>2</sup>)(<i>B</i> − 1 − <i>t</i><sup>4</sup>)</span>.</p></details>
+<details class="working"><summary>Independent check</summary><p> Counting points over a finite field gives <span class="math"><i>K</i></span> again from its stable locus and the fibres over <span class="math"><i>L</i></span>, and gives the stack series from the number of semistable pairs. Neither count uses the blow-up formula. The paper reproduces the polynomials of <span class="math"><i>K</i></span> and <span class="math"><i>W</i></span> in <a href="https://github.com/dombunnett/Kirwan.jl">Kirwan.jl</a>, a package for OSCAR; the package was not run for this entry.</p></details>
+</section>
+<section aria-labelledby="dp1-compact-h" id="dp1-compact">
+<h3 id="dp1-compact-h">Crossing the wall to K-moduli</h3>
+<p>Let <span class="math"><i>M</i></span> be the K-moduli space of ℚ-Gorenstein smoothable del Pezzo surfaces of degree one. Double covers identify it with the K-moduli space of pairs at <span class="math"><i>c</i> = 1/2</span>. It is related to <span class="math"><i>W</i></span> by a diagram <span class="math"><i>W</i> ← <i>Y</i> → <i>M</i></span>.</p>
+<ol class="chain">
+<li>At <span class="math"><i>c</i> = 1/3</span> the map <span class="math"><i>g</i> : <i>Y</i> → <i>W</i></span> contracts a divisor <span class="math"><i>D</i></span> to the point <span class="math"><i>p</i></span> given by <span class="math"><i>z</i><sup>2</sup>(<i>z</i> + <i>x</i><i>y</i>) = 0</span>, a double conic with a transverse conic. The divisor parametrises sextics with a node at the vertex of the cone (<a href="https://arxiv.org/abs/2611.10415">Ascher, DeVleming, Luo, Liu and Zhao, Theorems 1.3 and 4.1</a>). <span class="status preprint">preprint</span></li>
+<li>The divisor is the quotient <span class="math"><i>D</i> ≅ ℙ(1<sup>2</sup>, 2<sup>7</sup>) // (<i>T</i> ⋊ μ<sub>2</sub>)</span>, with torus weights <span class="math">(2, −2, −3, −2, −1, 0, 1, 2, 3)</span>. The group <span class="math">μ<sub>2</sub></span> exchanges the two branches of the node (Bunnett, Proposition 3.1). <span class="status preprint">preprint</span></li>
+<li>The map <span class="math"><i>f</i> : <i>Y</i> → <i>M</i></span> contracts one rational curve, of sextics with a separating <span class="math"><i>A</i><sub>7</sub></span> singularity, to a point. It is small and preserves intersection cohomology.</li>
+</ol>
+<div class="result">
+<div class="result-label">Rational intersection Poincaré polynomial</div>
+<p class="formula math"><i>I</i><i>P</i><sub><i>t</i></sub>(<i>M</i>) = 1 + 2<i>t</i><sup>2</sup> + 3<i>t</i><sup>4</sup> + 4<i>t</i><sup>6</sup> + 4<i>t</i><sup>8</sup> + 4<i>t</i><sup>10</sup> + 3<i>t</i><sup>12</sup> + 2<i>t</i><sup>14</sup> + <i>t</i><sup>16</sup></p><span aria-label="Betti numbers in even degrees from 0 to 16: 1, 2, 3, 4, 4, 4, 3, 2, 1" class="sky" role="img"><span class="col"><span class="bar" style="--h:0.25"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:0.5"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:0.75"></span><span class="n">3</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">4</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">4</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">4</span></span><span class="col"><span class="bar" style="--h:0.75"></span><span class="n">3</span></span><span class="col"><span class="bar" style="--h:0.5"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:0.25"></span><span class="n">1</span></span></span>
+<dl class="fields">
+<dt>Locus</dt><dd>compactification (K-moduli; contains the smooth locus as an open subset)</dd>
+<dt>Marking</dt><dd>unmarked</dd>
+<dt>Space</dt><dd>good moduli space of K-polystable degree-one del Pezzo surfaces</dd>
+<dt>Invariant</dt><dd>rational intersection cohomology, middle perversity; Euler characteristic 24</dd>
+<dt>Status</dt><dd><span class="status preprint">preprint</span>, using the wall-crossing diagram of a second preprint</dd>
+<dt>Source</dt><dd>Bunnett, <a href="https://arxiv.org/abs/2612.45104">Theorems 1.1 and 4.1</a>, arXiv:2612.45104v1 (December 2026), not yet refereed</dd>
+</dl>
+</div>
+<figure class="wall">
+<figcaption><span class="eyebrow">Degree one · preprint</span><strong>The wall at <i>c</i> = 1/3</strong></figcaption>
+<div aria-label="GIT quotient: 1, 1, 2, 2, 2, 2, 2, 1, 1. K-moduli: 1, 2, 3, 4, 4, 4, 3, 2, 1. Even degrees from 0." class="wall-plot" role="img"><span class="col"><span class="pair"><span class="bar a" style="--h:25%"></span><span class="bar b" style="--h:25%"></span></span><span class="n"><span class="na">1</span> <span class="nb">1</span></span><span class="deg">0</span></span><span class="col"><span class="pair"><span class="bar a" style="--h:25%"></span><span class="bar b" style="--h:50%"></span></span><span class="n"><span class="na">1</span> <span class="nb">2</span></span><span class="deg">2</span></span><span class="col"><span class="pair"><span class="bar a" style="--h:50%"></span><span class="bar b" style="--h:75%"></span></span><span class="n"><span class="na">2</span> <span class="nb">3</span></span><span class="deg">4</span></span><span class="col"><span class="pair"><span class="bar a" style="--h:50%"></span><span class="bar b" style="--h:100%"></span></span><span class="n"><span class="na">2</span> <span class="nb">4</span></span><span class="deg">6</span></span><span class="col"><span class="pair"><span class="bar a" style="--h:50%"></span><span class="bar b" style="--h:100%"></span></span><span class="n"><span class="na">2</span> <span class="nb">4</span></span><span class="deg">8</span></span><span class="col"><span class="pair"><span class="bar a" style="--h:50%"></span><span class="bar b" style="--h:100%"></span></span><span class="n"><span class="na">2</span> <span class="nb">4</span></span><span class="deg">10</span></span><span class="col"><span class="pair"><span class="bar a" style="--h:50%"></span><span class="bar b" style="--h:75%"></span></span><span class="n"><span class="na">2</span> <span class="nb">3</span></span><span class="deg">12</span></span><span class="col"><span class="pair"><span class="bar a" style="--h:25%"></span><span class="bar b" style="--h:50%"></span></span><span class="n"><span class="na">1</span> <span class="nb">2</span></span><span class="deg">14</span></span><span class="col"><span class="pair"><span class="bar a" style="--h:25%"></span><span class="bar b" style="--h:25%"></span></span><span class="n"><span class="na">1</span> <span class="nb">1</span></span><span class="deg">16</span></span></div>
+<p class="legend"><span><span class="sw a"></span>GIT quotient</span><span><span class="sw b"></span>K-moduli</span></p>
+<p class="figure-note">Intersection Betti numbers by cohomological degree · <a href="https://arxiv.org/abs/2612.45104">Bunnett, Theorem 1.1</a></p>
+</figure><div class="table-wrap">
+<table class="betti">
+<caption>Intersection Betti numbers by degree (odd degrees vanish)</caption>
+<thead><tr><th scope="col">degree</th><th>0</th><th>2</th><th>4</th><th>6</th><th>8</th><th>10</th><th>12</th><th>14</th><th>16</th></tr></thead>
+<tbody>
+<tr><th scope="row">K-moduli <span class="math"><i>M</i></span></th><td>1</td><td>2</td><td>3</td><td>4</td><td>4</td><td>4</td><td>3</td><td>2</td><td>1</td></tr>
+<tr><th scope="row">GIT quotient <span class="math"><i>W</i></span></th><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>1</td><td>1</td></tr>
+<tr class="diff"><th scope="row">difference</th><td>0</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>1</td><td>1</td><td>0</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Where the ten classes come from.</strong> All ten extra classes lie over the single point <span class="math"><i>p</i></span>, and <span class="math"><i>I</i><i>P</i><sub><i>t</i></sub>(<i>M</i>) − <i>I</i><i>P</i><sub><i>t</i></sub>(<i>W</i>) = <i>t</i><sup>2</sup><i>B</i>(<i>t</i>)</span>, where <span class="math"><i>B</i></span> is the polynomial of the fibre of <span class="math">π</span> over the same point. Away from its one strictly polystable point, <span class="math"><i>D</i></span> is cut into cells indexed by unordered pairs <span class="math">0 ≤ <i>i</i> ≤ <i>j</i> ≤ 3</span>, of dimension <span class="math">1 + <i>i</i> + <i>j</i></span>. The extra dimension is a direction fixed by the torus. The decomposition theorem gives the correction in degrees 8 and above, and Poincaré duality gives the rest.</p>
+<p><strong>The exchange of branches matters.</strong> The quotient by the connected torus alone keeps an ordering of the two branches at the node. It would contribute sixteen classes in place of ten (Remark 3.2).</p>
+</section>
+<section aria-labelledby="dp1-question-h" id="dp1-question">
+<h3 id="dp1-question-h">Comparison with degree two</h3>
+<p class="question">The pattern behind the <a href="degree-2.html#dp2-question">question asked in degree two</a> also holds here. Lemma 3.3, equation (3.1) and duality on the seven-dimensional divisor give <span class="math"><i>I</i><i>P</i><sub><i>t</i></sub>(<i>D</i>) = 1 + <i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> + 2<i>t</i><sup>6</sup> + 2<i>t</i><sup>8</sup> + 2<i>t</i><sup>10</sup> + <i>t</i><sup>12</sup> + <i>t</i><sup>14</sup></span>. Its terms up to degree 6, shifted by 2 and completed by duality about degree 8, are <span class="math"><i>t</i><sup>2</sup> + <i>t</i><sup>4</sup> + 2<i>t</i><sup>6</sup> + 2<i>t</i><sup>8</sup> + 2<i>t</i><sup>10</sup> + <i>t</i><sup>12</sup> + <i>t</i><sup>14</sup></span>. That is exactly the wall-crossing correction. <span class="status deduction">deduction</span></p>
+</section>
+<section aria-labelledby="dp1-sources-h" id="dp1-sources">
+<h3 id="dp1-sources-h">Sources</h3>
+<ol class="sources">
+<li>D. Bunnett, <a href="https://arxiv.org/abs/2612.45104">Cohomology of GIT and K-moduli spaces of degree-one del Pezzo surfaces</a>, arXiv:2612.45104v1 (2026). Used: Theorems 1.1, 2.1, 2.6 and 4.1, Corollary 2.7, Proposition 3.1, Remark 3.2, Lemma 3.3. <span class="status preprint">preprint</span></li>
+<li>K. Ascher, K. DeVleming, H. Luo, Y. Liu, J. Zhao, <a href="https://arxiv.org/abs/2611.10415">Birational geometry of K-moduli spaces of genus four curves</a>, arXiv:2611.10415 (2026). Used, as cited in the first source: Theorems 1.3, 4.1 and 4.7, Propositions 4.3, 7.11 and 7.12. <span class="status preprint">preprint</span></li>
+<li>Y. Odaka, C. Spotti, S. Sun, <a href="https://arxiv.org/abs/1210.0858">Compact moduli spaces of del Pezzo surfaces and Kähler–Einstein metrics</a>, J. Differential Geom. 102 (2016), 127–172. Used: §5.3. <span class="status published">published</span></li>
+<li>R. Miranda, The moduli of Weierstrass fibrations over <span class="math">ℙ<sup>1</sup></span>, Math. Ann. 255 (1981), 379–394. Used: Proposition 5.1. <span class="status published">published</span></li>
+<li>O. Tommasi, <a href="https://arxiv.org/abs/math/0312055">Rational cohomology of the moduli space of genus 4 curves</a>, Compos. Math. 141 (2005), 359–384. Used: Theorem 1.3. <span class="status published">published</span></li>
+<li>F. Kirwan, <i>Cohomology of Quotients in Symplectic and Algebraic Geometry</i> (1984); Partial desingularisations of quotients of nonsingular varieties and their Betti numbers, Ann. of Math. 122 (1985); Rational intersection cohomology of quotient varieties, Invent. Math. 86 (1986). The method used throughout. <span class="status published">published</span></li>
+</ol>
+
+</section>
+  <nav class="pager" aria-label="Entries"><a href="del-pezzo.html"><span>Back to</span>Del Pezzo surfaces</a><a href="degree-2.html"><span>Next</span>Degree two</a></nav>
+  </article>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>Dominic Bunnett · draft of December 2026</span>
+    <nav aria-label="Site"><a href="../index.html">Home</a><a href="../research.html">Research</a><a href="../trough/">The Trough</a></nav>
+  </div>
+</footer>
+</body>
+</html>

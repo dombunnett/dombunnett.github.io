@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<!-- Written by build.py. Edit data/families.json or content/, not this file. -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Dominic Bunnett">
+  <meta name="description" content="Del Pezzo surfaces of degree three: rational cohomology of the moduli spaces, with sources and derivations.">
+  <title>Del Pezzo surfaces of degree three · Cohomology of Moduli Spaces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=STIX+Two+Text:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap top">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">✳</span> Cohomology of Moduli Spaces</a>
+    <nav aria-label="Catalogue"><a href="del-pezzo.html" aria-current="true">Del Pezzo surfaces</a><a href="cubics.html">Cubic hypersurfaces</a><a href="patterns.html">Patterns</a></nav>
+  </div>
+</header>
+<main id="main">
+<header class="entry-hero">
+  <div class="wrap">
+    <div><p class="eyebrow"><a href="del-pezzo.html">Del Pezzo surfaces</a></p><h1>Del Pezzo surfaces of degree three</h1><p class="entry-meta">Fano dimension 2 · moduli dimension 4 · over ℂ · rational coefficients<br>Also part of <a href="cubics.html">Cubic hypersurfaces</a></p><nav class="degs" aria-label="Del Pezzo surfaces"><span class="degs-label" aria-hidden="true">Degree</span><a class="deg-link" href="degree-1.html"><span class="vh">Degree </span>1</a><a class="deg-link" href="degree-2.html"><span class="vh">Degree </span>2</a><a class="deg-link" href="degree-3.html" aria-current=page><span class="vh">Degree </span>3</a><a class="deg-link" href="degree-4.html"><span class="vh">Degree </span>4</a><a class="deg-all" href="compare.html">Compare</a></nav></div>
+    <svg class="planet" viewBox="-48 -48 96 96" aria-hidden="true"><g transform="translate(0 0)"><defs><radialGradient id="g45" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#ffd0c0"/><stop offset=".5" stop-color="#f0806c"/><stop offset="1" stop-color="#7b2a5c"/></radialGradient><clipPath id="c45"><circle r="26"/></clipPath></defs><circle r="26" fill="url(#g45)"/><g clip-path="url(#c45)"><circle cx="-11.7" cy="7.8" r="5.2" fill="#7b2a5c" fill-opacity=".25"/><circle cx="9.1" cy="-11.7" r="3.9" fill="#7b2a5c" fill-opacity=".25"/><circle cx="11.7" cy="10.4" r="6.8" fill="#7b2a5c" fill-opacity=".25"/><circle cx="-5.2" cy="-15.6" r="2.6" fill="#7b2a5c" fill-opacity=".25"/></g></g></svg>
+  </div>
+  <div class="wrap credits-wrap"><section class="credits" aria-labelledby="credits-h"><h2 id="credits-h">Whose work this is</h2><ul><li><strong><span class="who">Alfred Clebsch</span> and <span class="who">George Salmon</span></strong><span>the ring of invariants, which gives ℙ(1, 2, 3, 4, 5) <span class="credit-year">1860s</span></span></li><li><strong><span class="who">David Hilbert</span></strong><span>which cubic surfaces are stable <span class="credit-year">1893</span></span></li><li><strong><span class="who">Isao Naruki</span></strong><span>the smooth compactification of the marked space <span class="credit-year">1982</span></span></li><li><strong><span class="who">Frances Kirwan</span></strong><span>the method, and Betti numbers of the GIT quotient and its blowup <span class="credit-year">1989</span></span></li><li><strong><span class="who">Victor Vassiliev</span></strong><span>cohomology of the space of smooth cubic surfaces <span class="credit-year">1999</span></span></li><li><strong><span class="who">Daniel Allcock</span>, <span class="who">James Carlson</span> and <span class="who">Domingo Toledo</span></strong><span>the ball quotient <span class="credit-year">2002</span></span></li><li><strong><span class="who">Chris Peters</span> and <span class="who">Joseph Steenbrink</span></strong><span>the passage from smooth cubics to their moduli space <span class="credit-year">2003</span></span></li><li><strong><span class="who">Elisabetta Colombo</span> and <span class="who">Bert van Geemen</span></strong><span>Chow groups of Naruki’s compactification <span class="credit-year">2004</span></span></li><li><strong><span class="who">J. Zhang</span></strong><span>corrected the Betti numbers of the Kirwan blowup <span class="credit-year">2005</span></span></li><li><strong><span class="who">Yuji Odaka</span>, <span class="who">Cristiano Spotti</span> and <span class="who">Song Sun</span></strong><span>GIT is K-moduli <span class="credit-year">2016</span></span></li><li><strong><span class="who">Patricio Gallardo</span>, <span class="who">Matt Kerr</span> and <span class="who">Luca Schaffler</span></strong><span>Naruki’s space is the marked toroidal compactification <span class="credit-year">2021</span></span></li><li><strong><span class="who">Olof Bergvall</span> and <span class="who">Frank Gounelas</span></strong><span>cohomology of the marked smooth locus, with its symmetries <span class="credit-year">2019</span></span></li><li><strong><span class="who">Sebastian Casalaina-Martin</span>, <span class="who">Samuel Grushevsky</span>, <span class="who">Klaus Hulek</span> and <span class="who">Radu Laza</span></strong><span>Betti numbers of the toroidal and Naruki models, and why they differ from the Kirwan blowup <span class="credit-year">2023–24</span></span></li></ul></section></div>
+</header>
+<div class="wrap entry-grid">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#dp3-family">Family and markings</a></li><li><a href="#dp3-marked">Marked smooth locus</a></li><li><a href="#dp3-smooth">Unmarked smooth locus</a></li><li><a href="#dp3-compact">The compact model</a></li><li><a href="#dp3-kirwan">Three modifications of the 3<i>A</i><sub>2</sub> point</a></li><li><a href="#dp3-stack">Calculation, and the quotient stack</a></li><li><a href="#dp3-stable">Stable locus, and Naruki’s marked compactification</a></li><li><a href="#dp3-question">Comparison with degrees one and two</a></li><li><a href="#dp3-sources">Sources</a></li></ol></nav>
+  <article class="entry" id="del-pezzo-3">
+<dl aria-label="Family fields" class="spec">
+<dt>Object</dt><dd>smooth del Pezzo surface <span class="math"><i>S</i></span> with <span class="math"><i>K</i><sub><i>S</i></sub><sup>2</sup> = 3</span>, that is, a smooth cubic surface</dd>
+<dt>Dimension</dt><dd>2 (moduli dimension 19 − 15 = 4)</dd>
+<dt>Constructions</dt><dd>cubics in <span class="math">ℙ<sup>3</sup></span>; blowup of <span class="math">ℙ<sup>2</sup></span> in six points; GIT; K-moduli; four-dimensional ball quotient</dd>
+<dt>Results</dt><dd><a href="#dp3-marked">marked smooth locus</a>; <a href="#dp3-smooth">unmarked smooth locus</a>; <a href="#dp3-compact">K-moduli space</a>; <a href="#dp3-kirwan">Kirwan blowup, toroidal and Naruki models</a>; <a href="#dp3-stack">semistable quotient stack</a>; <a href="#dp3-stable">stable locus and marked compactification</a></dd>
+</dl>
+<section aria-labelledby="dp3-family-h" id="dp3-family">
+<h3 id="dp3-family-h">Family and markings</h3>
+<p>The anticanonical map embeds <span class="math"><i>S</i></span> in <span class="math">ℙ<sup>3</sup></span> as a cubic surface, and two such surfaces are isomorphic exactly when they are projectively equivalent. Equivalently, <span class="math"><i>S</i></span> is the blowup of <span class="math">ℙ<sup>2</sup></span> in six points, no three on a line and not all on a conic. A geometric marking records the six exceptional curves in order. The space <span class="math">𝒟<sub>3</sub></span> of marked surfaces is therefore the space of six ordered points in general position modulo <span class="math">PGL<sub>3</sub></span>, and forgetting the marking is the quotient by the Weyl group <span class="math"><i>W</i>(<i>E</i><sub>6</sub>)</span>, of order 51840.</p>
+</section>
+<section aria-labelledby="dp3-marked-h" id="dp3-marked">
+<h3 id="dp3-marked-h">Marked smooth locus</h3>
+<div class="result">
+<div class="result-label">Rational Poincaré polynomial</div>
+<p class="formula math"><i>P</i><sub><i>t</i></sub>(𝒟<sub>3</sub>) = 1 + 15<i>t</i> + 81<i>t</i><sup>2</sup> + 185<i>t</i><sup>3</sup> + 150<i>t</i><sup>4</sup> = (1 + 2<i>t</i>)(1 + 3<i>t</i>)(1 + 5<i>t</i>)<sup>2</sup></p><span aria-label="Betti numbers in degrees from 0 to 4: 1, 15, 81, 185, 150" class="sky big" role="img"><span class="col"><span class="bar" style="--h:0.03"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:0.0811"></span><span class="n">15</span></span><span class="col"><span class="bar" style="--h:0.438"></span><span class="n">81</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">185</span></span><span class="col"><span class="bar" style="--h:0.811"></span><span class="n">150</span></span></span>
+<dl class="fields">
+<dt>Locus</dt><dd>smooth</dd>
+<dt>Marking</dt><dd>geometric marking</dd>
+<dt>Space</dt><dd>coarse moduli space</dd>
+<dt>Invariant</dt><dd>ordinary cohomology, with its action of <span class="math"><i>W</i>(<i>E</i><sub>6</sub>)</span></dd>
+<dt>Status</dt><dd><span class="status published">published</span> · point counts re-derived for this entry</dd>
+<dt>Source</dt><dd>Bergvall and Gounelas, <a href="https://arxiv.org/abs/1904.10249">Lemma 1.2 and Theorem 1.1</a></dd>
+</dl>
+</div>
+<details class="working"><summary>How it is computed</summary><p> Forgetting the sixth point fibres <span class="math">𝒟<sub>3</sub></span> over the space of five points. The fibre is the plane without the ten lines through pairs of points and without the conic through all five, with polynomial <span class="math">(1 + 5<i>t</i>)<sup>2</sup></span>. The base is the plane without six lines, with polynomial <span class="math">(1 + 2<i>t</i>)(1 + 3<i>t</i>)</span>. The Weyl group action is much harder. Bergvall and Gounelas combine equivariant point counts with the cohomology of hyperplane and toric arrangements.</p></details>
+<div class="table-wrap">
+<table class="betti">
+<caption>Decomposition under <span class="math"><i>W</i>(<i>E</i><sub>6</sub>)</span>; <span class="math">φ<sub><i>d</i></sub><sup><i>e</i></sup></span> has dimension <span class="math"><i>d</i></span> <span class="status published">published</span></caption>
+<thead><tr><th scope="col">degree</th><th scope="col">Betti number</th><th scope="col">representation</th></tr></thead>
+<tbody>
+<tr><th scope="row">0</th><td>1</td><td><span class="math">φ<sub>1</sub><sup>0</sup></span></td></tr>
+<tr><th scope="row">1</th><td>15</td><td><span class="math">φ<sub>15</sub><sup>4</sup></span></td></tr>
+<tr><th scope="row">2</th><td>81</td><td><span class="math">φ<sub>81</sub><sup>6</sup></span></td></tr>
+<tr><th scope="row">3</th><td>185</td><td><span class="math">φ<sub>15</sub><sup>5</sup> + φ<sub>80</sub><sup>7</sup> + φ<sub>90</sub><sup>8</sup></span></td></tr>
+<tr><th scope="row">4</th><td>150</td><td><span class="math">φ<sub>10</sub><sup>9</sup> + φ<sub>80</sub><sup>7</sup> + φ<sub>30</sub><sup>3</sup> + φ<sub>30</sub><sup>15</sup></span></td></tr>
+</tbody>
+</table>
+</div>
+<details class="working"><summary>Point count</summary><p> The cohomology is minimally pure, so the Betti numbers are, up to sign, the coefficients of the point count <span class="math">(<i>q</i> − 2)(<i>q</i> − 3)(<i>q</i> − 5)<sup>2</sup></span>. Enumerating six-point configurations over <span class="math">𝔽<sub><i>p</i></sub></span> for <span class="math"><i>p</i> = 5, 7, 11, 13</span> gives 0, 80, 2592 and 7040, as this predicts.</p></details>
+</section>
+<section aria-labelledby="dp3-smooth-h" id="dp3-smooth">
+<h3 id="dp3-smooth-h">Unmarked smooth locus</h3>
+<div class="result">
+<div class="result-label">Rational Poincaré polynomial</div>
+<p class="formula math"><i>P</i><sub><i>t</i></sub>(𝒟<sub>3</sub>/<i>W</i>(<i>E</i><sub>6</sub>)) = 1</p>
+<dl class="fields">
+<dt>Locus</dt><dd>smooth</dd>
+<dt>Marking</dt><dd>unmarked</dd>
+<dt>Space</dt><dd>coarse moduli space (equal to the stack rationally)</dd>
+<dt>Invariant</dt><dd>ordinary cohomology</dd>
+<dt>Status</dt><dd><span class="status published">published</span></dd>
+<dt>Source</dt><dd>Vassiliev, <a href="https://arxiv.org/abs/1407.7229">Theorem 4</a>, for the space of smooth cubics; Bergvall and Gounelas, <a href="https://arxiv.org/abs/1904.10249">§1.2</a>, for the moduli space</dd>
+</dl>
+</div>
+<p>The trivial representation <span class="math">φ<sub>1</sub><sup>0</sup></span> occurs only in degree 0 of the table above, so the invariants are those of a point. Vassiliev’s earlier theorem gives the same answer another way. The space of smooth cubic surfaces has polynomial <span class="math">(1 + <i>t</i><sup>3</sup>)(1 + <i>t</i><sup>5</sup>)(1 + <i>t</i><sup>7</sup>)</span>, which is the polynomial of <span class="math">PGL<sub>4</sub></span>, and a Leray–Hirsch theorem of Peters and Steenbrink then leaves nothing for the quotient.</p>
+<details class="working"><summary>Check over a finite field</summary><p> The corresponding count is <span class="math"><i>q</i><sup>4</sup></span> surfaces, each weighted by the inverse of its number of automorphisms. Listing all cubics over <span class="math">𝔽<sub>2</sub></span> gives 322560 smooth ones, which is <span class="math">2<sup>4</sup> · |PGL<sub>4</sub>(𝔽<sub>2</sub>)|</span>.</p></details>
+</section>
+<section aria-labelledby="dp3-compact-h" id="dp3-compact">
+<h3 id="dp3-compact-h">The compact model</h3>
+<p>By a theorem of Hilbert (1893), a cubic surface is GIT stable when it has at most <span class="math"><i>A</i><sub>1</sub></span> singularities and semistable when it has at most <span class="math"><i>A</i><sub>1</sub></span> or <span class="math"><i>A</i><sub>2</sub></span> singularities. The only strictly polystable surface is <span class="math"><i>x</i><i>y</i><i>z</i> = <i>w</i><sup>3</sup></span>, which has three <span class="math"><i>A</i><sub>2</sub></span> singularities and is the toric surface <span class="math">ℙ<sup>2</sup>/μ<sub>3</sub></span>. Three descriptions give the same compact space <span class="math"><i>M</i></span>.</p>
+<ol class="chain">
+<li>The ring of invariants, found by Clebsch and Salmon in the nineteenth century, gives <span class="math">ℙ(Sym<sup>3</sup> ℂ<sup>4</sup>) // SL<sub>4</sub> ≅ ℙ(1, 2, 3, 4, 5)</span> (<a href="https://arxiv.org/abs/1904.08728">see Appendix C.2</a>). <span class="status published">published</span></li>
+<li>This GIT quotient is the K-moduli (Gromov–Hausdorff) compactification of smooth cubic surfaces (<a href="https://arxiv.org/abs/1210.0858">Odaka, Spotti and Sun, §4.2</a>). There is no modification between GIT and K-moduli, unlike in degrees one and two. <span class="status published">published</span></li>
+<li>It is also the Baily–Borel compactification of a ball quotient <span class="math">ℬ<sub>4</sub>/Γ</span>, with the <span class="math">3<i>A</i><sub>2</sub></span> point as its one cusp. This is due to Allcock, Carlson and Toledo (2002), with another construction by Dolgachev, van Geemen and Kondō (2005) (<a href="https://arxiv.org/abs/1904.08728">see Appendix C.2</a>). <span class="status published">published</span></li>
+</ol>
+<div class="result">
+<div class="result-label">Rational Poincaré polynomial</div>
+<p class="formula math"><i>P</i><sub><i>t</i></sub>(<i>M</i>) = <i>IP</i><sub><i>t</i></sub>(<i>M</i>) = 1 + <i>t</i><sup>2</sup> + <i>t</i><sup>4</sup> + <i>t</i><sup>6</sup> + <i>t</i><sup>8</sup></p><span aria-label="Betti numbers in even degrees from 0 to 8: 1, 1, 1, 1, 1" class="sky" role="img"><span class="col"><span class="bar" style="--h:1"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">1</span></span></span>
+<dl class="fields">
+<dt>Locus</dt><dd>compactification (K-moduli; contains the smooth locus as an open subset)</dd>
+<dt>Marking</dt><dd>unmarked</dd>
+<dt>Space</dt><dd>good moduli space of K-polystable cubic surfaces</dd>
+<dt>Invariant</dt><dd>ordinary and intersection cohomology, which agree because <span class="math"><i>M</i></span> has finite quotient singularities; Euler characteristic 5</dd>
+<dt>Status</dt><dd><span class="status published">published</span> · re-derived for this entry</dd>
+<dt>Source</dt><dd>Kirwan 1989, Theorem 1.6, as quoted by Casalaina-Martin, Grushevsky, Hulek and Laza, <a href="https://arxiv.org/abs/1904.08728">equation (C.2)</a></dd>
+</dl>
+</div>
+</section>
+<section aria-labelledby="dp3-kirwan-h" id="dp3-kirwan">
+<h3 id="dp3-kirwan-h">Three modifications of the 3<i>A</i><sub>2</sub> point</h3>
+<p>Three spaces replace the <span class="math">3<i>A</i><sub>2</sub></span> point by a divisor: the Kirwan blowup <span class="math"><i>M</i><sup>K</sup></span>, the toroidal compactification of <span class="math">ℬ<sub>4</sub>/Γ</span>, and the quotient of Naruki’s space of marked cubic surfaces by <span class="math"><i>W</i>(<i>E</i><sub>6</sub>)</span>.</p>
+<div class="result">
+<div class="result-label">Rational Poincaré polynomial, the same for all three</div>
+<p class="formula math"><i>P</i><sub><i>t</i></sub> = 1 + 2<i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> + 2<i>t</i><sup>6</sup> + <i>t</i><sup>8</sup></p><span aria-label="Betti numbers in even degrees from 0 to 8: 1, 2, 2, 2, 1" class="sky" role="img"><span class="col"><span class="bar" style="--h:0.5"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:0.5"></span><span class="n">1</span></span></span>
+<dl class="fields">
+<dt>Locus</dt><dd>birational models of the compactification</dd>
+<dt>Marking</dt><dd>unmarked</dd>
+<dt>Space</dt><dd>projective varieties with finite quotient singularities</dd>
+<dt>Invariant</dt><dd>ordinary cohomology; Euler characteristic 8</dd>
+<dt>Status</dt><dd><span class="status published">published</span> · Kirwan blowup re-derived for this entry</dd>
+<dt>Source</dt><dd>Kirwan blowup: Kirwan 1989, corrected by Zhang 2005. Toroidal and Naruki models: Casalaina-Martin, Grushevsky, Hulek and Laza, <a href="https://arxiv.org/abs/1904.08728">Theorem C.1 and Proposition C.4</a>, who also quote the first in equation (C.2)</dd>
+</dl>
+</div>
+<p><strong>Equal Betti numbers, different spaces.</strong> The natural birational map between the Kirwan blowup and the toroidal model does not extend to a morphism in either direction, and the two spaces are not K-equivalent. They do have the same class in the Grothendieck ring of varieties (<a href="https://arxiv.org/abs/2207.03533">Theorems 1.1, 1.2 and 1.3</a>). <span class="status published">published</span></p>
+<p><strong>A correction in the literature.</strong> Kirwan’s 1989 paper gives different Betti numbers for <span class="math"><i>M</i><sup>K</sup></span>, because it includes a contribution from a stabiliser <span class="math">SO<sub>3</sub></span> that does not occur. Zhang’s 2005 thesis corrects this, and the intersection Betti numbers of <span class="math"><i>M</i></span> in Kirwan’s paper are right (<a href="https://arxiv.org/abs/1904.08728">Appendix C.2, footnote</a>).</p>
+<h3 id="dp3-stack">Calculation, and the quotient stack</h3>
+<p>The calculation below was run for this entry from the weights of <span class="math">Sym<sup>3</sup> ℂ<sup>4</sup></span> alone. Removing the unstable strata from <span class="math">ℙ<sup>19</sup></span> gives the equivariant series of the semistable cubics, which is the Poincaré series of the K-moduli stack:</p>
+<p class="formula math"><i>P</i><sub><i>t</i></sub>(ℳ) = <i>t</i><sup>2</sup> + <i>t</i><sup>4</sup> + <i>t</i><sup>6</sup> + <i>t</i><sup>8</sup> + 1/((1 − <i>t</i><sup>4</sup>)(1 − <i>t</i><sup>6</sup>))</p>
+<p>The slice at the <span class="math">3<i>A</i><sub>2</sub></span> surface used below is in Zhang’s thesis, as noted in <a href="https://arxiv.org/abs/2207.03533">§3 of the comparison paper</a>. The series agrees with the published value <span class="math">1 + <i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup></span> through degree 4, and the closed form is a <span class="status deduction">deduction</span>. The last term is the series of the stabiliser of the <span class="math">3<i>A</i><sub>2</sub></span> surface, a two-dimensional torus extended by <span class="math"><i>S</i><sub>3</sub></span>. The normal slice at that surface is spanned by <span class="math"><i>x</i><sup>3</sup>, <i>y</i><sup>3</sup>, <i>z</i><sup>3</sup>, <i>w</i><i>x</i><sup>2</sup>, <i>w</i><i>y</i><sup>2</sup>, <i>w</i><i>z</i><sup>2</sup></span>. Its projective quotient by the torus is a toric threefold with the Betti numbers of <span class="math">(ℙ<sup>1</sup>)<sup>3</sup></span>, and <span class="math"><i>S</i><sub>3</sub></span> permutes the three factors, so the exceptional divisor <span class="math"><i>E</i></span> has polynomial <span class="math">1 + <i>t</i><sup>2</sup> + <i>t</i><sup>4</sup> + <i>t</i><sup>6</sup></span>. Replacing the stabiliser series by that of <span class="math"><i>E</i></span> gives <span class="math"><i>M</i><sup>K</sup></span>. Removing <span class="math"><i>t</i><sup>2</sup> + <i>t</i><sup>4</sup> + <i>t</i><sup>6</sup></span> then gives <span class="math"><i>M</i></span>, in agreement with <span class="math">ℙ(1, 2, 3, 4, 5)</span>.</p>
+</section>
+<section aria-labelledby="dp3-stable-h" id="dp3-stable">
+<h3 id="dp3-stable-h">Stable locus, and Naruki’s marked compactification</h3>
+<p>The stable cubic surfaces are those with at most <span class="math"><i>A</i><sub>1</sub></span> singularities. Their moduli space is <span class="math"><i>M</i></span> without the <span class="math">3<i>A</i><sub>2</sub></span> point. Since <span class="math"><i>M</i></span> has finite quotient singularities, duality gives <span class="math">1 + <i>t</i><sup>2</sup> + <i>t</i><sup>4</sup> + <i>t</i><sup>6</sup></span>. <span class="status deduction">deduction</span></p>
+<p>Naruki’s cross ratio variety (1982) is a smooth compactification of the marked space <span class="math">𝒟<sub>3</sub></span>. Gallardo, Kerr and Schaffler showed that it is the toroidal compactification of the marked ball quotient (<a href="https://arxiv.org/abs/2006.01314">2021</a>). Its Chow groups have ranks 1, 61, 147, 61, 1 (<a href="https://arxiv.org/abs/math/0210465">Colombo and van Geemen, Theorem 2.4</a>). <span class="status published">published</span> Its boundary consists of 36 divisors of nodal surfaces and 40 cusp divisors <span class="math">(ℙ<sup>1</sup>)<sup>3</sup></span>. Counting points stratum by stratum gives <span class="math"><i>q</i><sup>4</sup> + 61<i>q</i><sup>3</sup> + 147<i>q</i><sup>2</sup> + 61<i>q</i> + 1</span>, so these ranks are also the even Betti numbers. The ranks of the <span class="math"><i>W</i>(<i>E</i><sub>6</sub>)</span>-invariants are 1, 2, 2, 2, 1, as in the Naruki quotient above.</p>
+</section>
+<section aria-labelledby="dp3-question-h" id="dp3-question">
+<h3 id="dp3-question-h">Comparison with degrees one and two</h3>
+<p>Cubic surfaces have no K-moduli wall to compare. The Kirwan blowup is still a test of the <a href="degree-2.html#dp2-question">question asked in degree two</a>, because it replaces one polystable point by a divisor.</p>
+<div class="table-wrap">
+<table class="betti">
+<caption>Exceptional divisor and change in intersection Betti numbers, even degrees <span class="status deduction">deduction</span></caption>
+<thead><tr><th scope="col">Modification</th><th scope="col">divisor, from degree 0</th><th scope="col">change, from degree 2</th></tr></thead>
+<tbody>
+<tr><th scope="row">degree one, wall at <span class="math"><i>c</i></span> = 1/3</th><td>1, 1, 2, 2, 2, 2, 1, 1</td><td>1, 1, 2, 2, 2, 1, 1</td></tr>
+<tr><th scope="row">degree two, double conic</th><td>1, 1, 2, 2, 1, 1</td><td>1, 1, 2, 1, 1</td></tr>
+<tr><th scope="row">degree three, <span class="math">3<i>A</i><sub>2</sub></span> point</th><td>1, 1, 1, 1</td><td>1, 1, 1</td></tr>
+</tbody>
+</table>
+</div>
+<p class="question">The rule has a general reason. Suppose <span class="math"><i>Y</i> → <i>W</i></span> contracts a divisor <span class="math"><i>E</i></span> to a point <span class="math"><i>p</i></span>, and that near <span class="math"><i>p</i></span> it looks like the contraction of the zero section of a negative line bundle on <span class="math"><i>E</i></span>, up to finite groups. Let <span class="math"><i>n</i> = dim <i>W</i></span>. In degrees below <span class="math"><i>n</i></span>, the stalk of the intersection complex of <span class="math"><i>W</i></span> at <span class="math"><i>p</i></span> is the primitive part of <span class="math"><i>IH</i><sup>*</sup>(<i>E</i>)</span>. By the decomposition theorem of Beilinson, Bernstein, Deligne and Gabber the change in degree <span class="math"><i>k</i> ≤ <i>n</i></span> is then <span class="math"><i>IH</i><sup><i>k</i>−2</sup>(<i>E</i>)</span>, and duality gives the degrees above <span class="math"><i>n</i></span>. A blowup of a Luna slice at the origin has this form. For a K-moduli wall, what remains is to check the local form at <span class="math"><i>p</i></span>. <span class="status deduction">deduction</span></p>
+<p class="exploratory"><strong>Exploratory.</strong> The marked polynomials factor in degrees two, three and four. They are <span class="math">(1 + 3<i>t</i>)(1 + 5<i>t</i>)(1 + 7<i>t</i>)(1 + 20<i>t</i> + 119<i>t</i><sup>2</sup> + 175<i>t</i><sup>3</sup>)</span>, <span class="math">(1 + 2<i>t</i>)(1 + 3<i>t</i>)(1 + 5<i>t</i>)<sup>2</sup></span> and <span class="math">(1 + 2<i>t</i>)(1 + 3<i>t</i>)</span>. In degrees three and four the factors come from forgetting points one at a time. The cubic factor in degree two does not split over ℚ, so that explanation does not carry over directly.</p>
+</section>
+<section aria-labelledby="dp3-sources-h" id="dp3-sources">
+<h3 id="dp3-sources-h">Sources</h3>
+<ol class="sources">
+<li>O. Bergvall, F. Gounelas, <a href="https://arxiv.org/abs/1904.10249">Cohomology of moduli spaces of del Pezzo surfaces</a>, arXiv:1904.10249v3, to appear in Math. Nachr. according to arXiv. Used: Theorem 1.1, Lemma 1.2, §1.2, Tables 1 and 3. <span class="status published">published</span></li>
+<li>V. A. Vassiliev, <a href="https://arxiv.org/abs/1407.7229">How to calculate homology groups of spaces of nonsingular algebraic projective hypersurfaces</a>, Proc. Steklov Inst. Math. 225 (1999). Used: Theorem 4. <span class="status published">published</span></li>
+<li>Y. Odaka, C. Spotti, S. Sun, <a href="https://arxiv.org/abs/1210.0858">Compact moduli spaces of del Pezzo surfaces and Kähler–Einstein metrics</a>, J. Differential Geom. 102 (2016), 127–172. Used: Theorem 4.3 and §4.2. <span class="status published">published</span></li>
+<li>S. Casalaina-Martin, S. Grushevsky, K. Hulek, R. Laza, <a href="https://arxiv.org/abs/1904.08728">Cohomology of the moduli space of cubic threefolds and its smooth models</a>, Mem. Amer. Math. Soc. 282 (2023), no. 1395. Used: Appendix C. <span class="status published">published</span></li>
+<li>S. Casalaina-Martin, S. Grushevsky, K. Hulek, R. Laza, <a href="https://arxiv.org/abs/2207.03533">Non-isomorphic smooth compactifications of the moduli space of cubic surfaces</a>, Nagoya Math. J. 254 (2024), 315–365. Used: Theorems 1.1–1.3, §8. <span class="status published">published</span></li>
+<li>F. Kirwan, <a href="https://doi.org/10.1215/S0012-7094-89-05804-3">Moduli spaces of degree <span class="math"><i>d</i></span> hypersurfaces in <span class="math">ℙ<sub><i>n</i></sub></span></a>, Duke Math. J. 58 (1989), 39–78. Used only as reported in source 4. <span class="status published">published</span></li>
+<li>E. Colombo, B. van Geemen, <a href="https://arxiv.org/abs/math/0210465">The Chow group of the moduli space of marked cubic surfaces</a>, Ann. Mat. Pura Appl., <a href="https://doi.org/10.1007/s10231-003-0097-x">doi:10.1007/s10231-003-0097-x</a>. Used: Theorem 2.4. <span class="status published">published</span></li>
+<li>D. Hilbert, Über die vollen Invariantensysteme, Math. Ann. 42 (1893), 313–373. Not read here; used as reported in source 3. <span class="status published">published</span></li>
+<li>A. Clebsch and G. Salmon on the invariants of cubic surfaces, as reported by Elsenhans and Jahnel, <a href="https://arxiv.org/abs/1909.00497">Computing invariants of cubic surfaces</a>, and in source 3. <span class="status published">published</span></li>
+<li>D. Allcock, J. A. Carlson, D. Toledo, The complex hyperbolic geometry of the moduli space of cubic surfaces, J. Algebraic Geom. 11 (2002), 659–724. Used as reported in source 4. <span class="status published">published</span></li>
+<li>I. V. Dolgachev, B. van Geemen, S. Kondō, A complex ball uniformization of the moduli space of cubic surfaces via periods of K3 surfaces, J. Reine Angew. Math. 588 (2005), 99–148. Used as reported in source 4. <span class="status published">published</span></li>
+<li>I. Naruki, Cross ratio variety as a moduli space of cubic surfaces, with an appendix by E. Looijenga, Proc. London Math. Soc. (3) 45 (1982), 1–30. Used as reported in sources 4 and 5. <span class="status published">published</span></li>
+<li>J. Zhang, Geometric compactification of moduli space of cubic surfaces and Kirwan blowup, PhD thesis, Rice University (2005). Not read here; used as reported in sources 4 and 5.</li>
+<li>P. Gallardo, M. Kerr, L. Schaffler, <a href="https://arxiv.org/abs/2006.01314">Geometric interpretation of toroidal compactifications of moduli of points in the line and cubic surfaces</a> (2021). Used as reported in source 5. <span class="status published">published</span></li>
+<li>C. A. M. Peters, J. H. M. Steenbrink, <a href="https://arxiv.org/abs/math/0112093">Degeneration of the Leray spectral sequence for certain geometric quotients</a>, Mosc. Math. J. 3 (2003). <span class="status published">published</span></li>
+</ol>
+
+</section>
+  <nav class="pager" aria-label="Entries"><a href="degree-2.html"><span>Previous</span>Degree two</a><a href="degree-4.html"><span>Next</span>Degree four</a></nav>
+  </article>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>Dominic Bunnett · draft of December 2026</span>
+    <nav aria-label="Site"><a href="../index.html">Home</a><a href="../research.html">Research</a><a href="../trough/">The Trough</a></nav>
+  </div>
+</footer>
+</body>
+</html>

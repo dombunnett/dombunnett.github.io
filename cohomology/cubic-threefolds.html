@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<!-- Written by build.py. Edit data/families.json or content/, not this file. -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Dominic Bunnett">
+  <meta name="description" content="Cubic threefolds: rational cohomology of the moduli spaces, with sources and derivations.">
+  <title>Cubic threefolds · Cohomology of Moduli Spaces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=STIX+Two+Text:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap top">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">✳</span> Cohomology of Moduli Spaces</a>
+    <nav aria-label="Catalogue"><a href="del-pezzo.html">Del Pezzo surfaces</a><a href="cubics.html" aria-current="true">Cubic hypersurfaces</a><a href="patterns.html">Patterns</a></nav>
+  </div>
+</header>
+<main id="main">
+<header class="entry-hero">
+  <div class="wrap">
+    <div><p class="eyebrow"><a href="cubics.html">Cubic hypersurfaces</a></p><h1>Cubic threefolds</h1><p class="entry-meta">Fano dimension 3 · moduli dimension 10 · over ℂ · rational coefficients</p><nav class="degs" aria-label="Cubic hypersurfaces"><span class="degs-label" aria-hidden="true">Dimension</span><a class="deg-link" href="degree-3.html"><span class="vh">Dimension </span>2</a><a class="deg-link" href="cubic-threefolds.html" aria-current=page><span class="vh">Dimension </span>3</a></nav></div>
+    <svg class="planet" viewBox="-48 -48 96 96" aria-hidden="true"><g transform="translate(0 0)"><defs><radialGradient id="g52" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#e2fbff"/><stop offset=".5" stop-color="#4fb3c9"/><stop offset="1" stop-color="#1c3f73"/></radialGradient><clipPath id="c52"><circle r="26"/></clipPath></defs><path d="M-41.6 0A41.6 11.9 0 0 1 41.6 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="1.3"/><path d="M-48.1 0A48.1 13.8 0 0 1 48.1 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="1.8"/><circle r="26" fill="url(#g52)"/><g clip-path="url(#c52)"><path d="M-26.0 -14.3Q0 -6.5 26.0 -14.3" stroke="#e2fbff" stroke-opacity=".3" stroke-width="2.1" fill="none"/><path d="M-26.0 3.9Q0 11.7 26.0 3.9" stroke="#e2fbff" stroke-opacity=".3" stroke-width="3.6" fill="none"/></g><path d="M-41.6 0A41.6 11.9 0 0 0 41.6 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="1.3"/><path d="M-48.1 0A48.1 13.8 0 0 0 48.1 0" transform="rotate(-18)" fill="none" stroke="#f2c997" stroke-width="1.8"/></g></svg>
+  </div>
+  <div class="wrap credits-wrap"><section class="credits" aria-labelledby="credits-h"><h2 id="credits-h">Whose work this is</h2><ul><li><strong><span class="who">Frances Kirwan</span></strong><span>the method for the cohomology of GIT quotients <span class="credit-year">1984–86</span></span></li><li><strong><span class="who">Frances Kirwan</span></strong><span>intersection cohomology of twelve points on a line, the chordal cubic divisor <span class="credit-year">1989</span></span></li><li><strong><span class="who">Daniel Allcock</span> and <span class="who">Mutsumi Yokoyama</span></strong><span>each worked out which cubic threefolds are stable <span class="credit-year">2002–03</span></span></li><li><strong><span class="who">Eduard Looijenga</span></strong><span>the small modification of the Baily–Borel compactification <span class="credit-year">2003</span></span></li><li><strong><span class="who">Chris Peters</span> and <span class="who">Joseph Steenbrink</span></strong><span>the passage from smooth cubics to their moduli space <span class="credit-year">2003</span></span></li><li><strong><span class="who">Eduard Looijenga</span> and <span class="who">Rogier Swierstra</span></strong><span>the ball quotient <span class="credit-year">2007–11</span></span></li><li><strong><span class="who">Daniel Allcock</span>, <span class="who">James Carlson</span> and <span class="who">Domingo Toledo</span></strong><span>the ball quotient, independently <span class="credit-year">2007–11</span></span></li><li><strong><span class="who">Orsola Tommasi</span></strong><span>stable cohomology of the smooth locus <span class="credit-year">2014</span></span></li><li><strong><span class="who">Yuchen Liu</span> and <span class="who">Chenyang Xu</span></strong><span>GIT is K-moduli <span class="credit-year">2019</span></span></li><li><strong><span class="who">Sebastian Casalaina-Martin</span>, <span class="who">Samuel Grushevsky</span>, <span class="who">Klaus Hulek</span> and <span class="who">Radu Laza</span></strong><span>cohomology of all five compact models <span class="credit-year">2023</span></span></li></ul></section></div>
+</header>
+<div class="wrap entry-grid">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#ct-smooth">Family and smooth locus</a></li><li><a href="#ct-compact">The K-moduli space</a></li><li><a href="#ct-models">Four other compact models</a></li><li><a href="#ct-stack">Calculation, and the quotient stack</a></li><li><a href="#ct-stable">The class of the stable locus</a></li><li><a href="#ct-question">Comparison with surfaces</a></li><li><a href="#ct-sources">Sources</a></li></ol></nav>
+  <article class="entry" id="cubic-threefolds">
+<dl aria-label="Family fields" class="spec">
+<dt>Object</dt><dd>smooth cubic hypersurface <span class="math"><i>X</i> ⊂ ℙ<sup>4</sup></span>, a Fano threefold of index 2 and degree 3</dd>
+<dt>Dimension</dt><dd>3 (moduli dimension 34 − 24 = 10)</dd>
+<dt>Constructions</dt><dd>GIT of cubics in <span class="math">ℙ<sup>4</sup></span>; K-moduli; ten-dimensional ball quotient, through periods of cubic fourfolds</dd>
+<dt>Results</dt><dd><a href="#ct-smooth">smooth locus</a>, mostly open; <a href="#ct-compact">K-moduli space</a>; <a href="#ct-models">four other compact models</a>; <a href="#ct-stack">semistable quotient stack</a>; <a href="#ct-stable">class of the stable locus</a></dd>
+</dl>
+<section aria-labelledby="ct-smooth-h" id="ct-smooth">
+<h3 id="ct-smooth-h">Family and smooth locus</h3>
+<p>Two cubic threefolds are isomorphic exactly when they are projectively equivalent, so the moduli space of smooth ones is <span class="math"><i>M</i> = (ℙ<sup>34</sup> ∖ Δ)/PGL<sub>5</sub></span>. By Peters and Steenbrink, the rational cohomology of the space of smooth cubic forms is that of <span class="math"><i>M</i></span> tensored with that of <span class="math">GL<sub>5</sub></span> (<a href="https://arxiv.org/abs/math/0112093">Peters and Steenbrink</a>). <span class="status published">published</span></p>
+<p>Tommasi’s stability theorem gives <span class="math"><i>H</i><sup><i>k</i></sup>(<i>M</i>) = 0</span> for <span class="math">0 &lt; <i>k</i> &lt; (<i>d</i> + 1)/2</span>, where <span class="math"><i>d</i></span> is the degree of the hypersurface. For cubics this covers only <span class="math"><i>k</i> = 1</span> (<a href="https://arxiv.org/abs/1311.2497">Tommasi, Theorem and Corollary</a>). <span class="status published">published</span></p>
+<p class="question"><strong>Not known here.</strong> A search in December 2026 found no published computation of the remaining Betti numbers of <span class="math"><i>M</i></span>. For cubic surfaces the answer is that of a point, by <a href="degree-3.html#dp3-smooth">Vassiliev’s calculation</a>. A count of smooth cubic threefolds over small finite fields would be a first test. <span class="status open">not computed here</span></p>
+</section>
+<section aria-labelledby="ct-compact-h" id="ct-compact">
+<h3 id="ct-compact-h">The K-moduli space</h3>
+<p>Allcock (2003) and Yokoyama (2002) describe the GIT quotient <span class="math"><i>M</i><sup>GIT</sup> = ℙ(Sym<sup>3</sup> ℂ<sup>5</sup>) // SL<sub>5</sub></span> by singularities.</p>
+<ol class="chain">
+<li>A cubic threefold is stable exactly when its singularities are at worst of types <span class="math"><i>A</i><sub>1</sub></span> to <span class="math"><i>A</i><sub>4</sub></span> (<a href="https://doi.org/10.1090/S1056-3911-02-00313-2">Allcock</a> and Yokoyama, as stated in <a href="https://arxiv.org/abs/1904.08728">Theorem 2.2 of the memoir</a>). <span class="status published">published</span></li>
+<li>The strictly polystable threefolds form an isolated point and a rational curve. The point is <span class="math"><i>x</i><sub>0</sub><i>x</i><sub>1</sub><i>x</i><sub>2</sub> + <i>x</i><sub>3</sub><sup>3</sup> + <i>x</i><sub>4</sub><sup>3</sup> = 0</span>, with three <span class="math"><i>D</i><sub>4</sub></span> singularities. The curve <span class="math">𝒯 ≅ ℙ<sup>1</sup></span> consists of threefolds with two <span class="math"><i>A</i><sub>5</sub></span> singularities. One of them has an extra node, and one is the chordal cubic, the secant variety of the rational normal quartic. <span class="status published">published</span></li>
+<li>The GIT quotient is the K-moduli space of cubic threefolds (<a href="https://arxiv.org/abs/1706.01933">Liu and Xu, Theorem 1.1</a>). As for cubic surfaces, there is no modification between GIT and K-moduli. <span class="status published">published</span></li>
+</ol>
+<div class="result">
+<div class="result-label">Rational intersection Poincaré polynomial</div>
+<p class="formula math"><span class="math"><i>I</i><i>P</i><sub><i>t</i></sub>(<i>M</i><sup>GIT</sup>) = 1 + <i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> + 3<i>t</i><sup>6</sup> + 4<i>t</i><sup>8</sup> + 5<i>t</i><sup>10</sup> + 4<i>t</i><sup>12</sup> + 3<i>t</i><sup>14</sup> + 2<i>t</i><sup>16</sup> + <i>t</i><sup>18</sup> + <i>t</i><sup>20</sup></span></p><span class="sky" role="img" aria-label="Betti numbers in even degrees from 0 to 20: 1, 1, 2, 3, 4, 5, 4, 3, 2, 1, 1"><span class="col"><span class="bar" style="--h:0.2"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:0.2"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:0.4"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:0.6"></span><span class="n">3</span></span><span class="col"><span class="bar" style="--h:0.8"></span><span class="n">4</span></span><span class="col"><span class="bar" style="--h:1"></span><span class="n">5</span></span><span class="col"><span class="bar" style="--h:0.8"></span><span class="n">4</span></span><span class="col"><span class="bar" style="--h:0.6"></span><span class="n">3</span></span><span class="col"><span class="bar" style="--h:0.4"></span><span class="n">2</span></span><span class="col"><span class="bar" style="--h:0.2"></span><span class="n">1</span></span><span class="col"><span class="bar" style="--h:0.2"></span><span class="n">1</span></span></span>
+<dl class="fields">
+<dt>Locus</dt><dd>compactification (K-moduli; contains the smooth locus as an open subset)</dd>
+<dt>Marking</dt><dd>unmarked</dd>
+<dt>Space</dt><dd>good moduli space of K-polystable cubic threefolds</dd>
+<dt>Invariant</dt><dd>intersection cohomology; Euler characteristic 27</dd>
+<dt>Status</dt><dd><span class="status published">published</span> · agrees with the independent calculation below</dd>
+<dt>Source</dt><dd>Casalaina-Martin, Grushevsky, Hulek and Laza, <a href="https://arxiv.org/abs/1904.08728">Theorem 1.1 and §5.3</a></dd>
+</dl>
+</div>
+<p>The ordinary cohomology of <span class="math"><i>M</i><sup>GIT</sup></span> is a different question, because the space does not have finite quotient singularities at the strictly polystable points. <span class="status open">not computed here</span></p>
+</section>
+<section aria-labelledby="ct-models-h" id="ct-models">
+<h3 id="ct-models-h">Four other compact models</h3>
+<p>Periods of cubic fourfolds embed <span class="math"><i>M</i></span> as an open subset of a ten-dimensional ball quotient <span class="math">ℬ/Γ</span>. The complement is a nodal divisor and a hyperelliptic divisor. The Baily–Borel compactification <span class="math">(ℬ/Γ)<sup>*</sup></span> adds two cusps, called <span class="math">3<i>D</i><sub>4</sub></span> and <span class="math">2<i>A</i><sub>5</sub></span> (<a href="https://arxiv.org/abs/math/0608287">Allcock, Carlson and Toledo</a>; <a href="https://arxiv.org/abs/math/0608279">Looijenga and Swierstra</a>, independently). <span class="status published">published</span></p>
+<ol class="chain">
+<li>Blowing up the chordal cubic point of <span class="math"><i>M</i><sup>GIT</sup></span> gives <span class="math"><i>M̂</i></span>. The exceptional divisor is the space of twelve unordered points on <span class="math">ℙ<sup>1</sup></span>.</li>
+<li>A small map <span class="math"><i>M̂</i> → (ℬ/Γ)<sup>*</sup></span> contracts the strict transform of the curve <span class="math">𝒯</span> to the <span class="math">2<i>A</i><sub>5</sub></span> cusp. It is a case of a construction of Looijenga (2003).</li>
+<li>Two spaces with finite quotient singularities resolve the cusps. One is the Kirwan blowup <span class="math"><i>M</i><sup>K</sup></span> and the other is the toroidal compactification.</li>
+</ol>
+<div class="table-wrap">
+<table class="betti">
+<caption>Betti numbers in even degrees; odd degrees vanish <span class="status published">published</span></caption>
+<thead><tr><th scope="col">Model</th><th scope="col">0</th><th scope="col">2</th><th scope="col">4</th><th scope="col">6</th><th scope="col">8</th><th scope="col">10</th><th scope="col">12</th><th scope="col">14</th><th scope="col">16</th><th scope="col">18</th><th scope="col">20</th><th scope="col">Euler</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="math"><i>M</i><sup>GIT</sup></span>, <span class="math"><i>I</i><i>H</i></span></th><td>1</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>1</td><td>27</td></tr>
+<tr><th scope="row"><span class="math"><i>M̂</i></span>, <span class="math"><i>I</i><i>H</i></span></th><td>1</td><td>2</td><td>3</td><td>5</td><td>6</td><td>8</td><td>6</td><td>5</td><td>3</td><td>2</td><td>1</td><td>42</td></tr>
+<tr><th scope="row"><span class="math">(ℬ/Γ)<sup>*</sup></span>, <span class="math"><i>I</i><i>H</i></span></th><td>1</td><td>2</td><td>3</td><td>5</td><td>6</td><td>7</td><td>6</td><td>5</td><td>3</td><td>2</td><td>1</td><td>41</td></tr>
+<tr><th scope="row"><span class="math"><i>M</i><sup>K</sup></span>, <span class="math"><i>H</i></span></th><td>1</td><td>4</td><td>6</td><td>10</td><td>13</td><td>15</td><td>13</td><td>10</td><td>6</td><td>4</td><td>1</td><td>83</td></tr>
+<tr><th scope="row">toroidal, <span class="math"><i>H</i></span></th><td>1</td><td>4</td><td>6</td><td>10</td><td>13</td><td>15</td><td>13</td><td>10</td><td>6</td><td>4</td><td>1</td><td>83</td></tr>
+</tbody>
+</table>
+</div>
+<p>All five rows are <a href="https://arxiv.org/abs/1904.08728">Theorem 1.1 of the memoir</a>.</p>
+<p><strong>Equal Betti numbers, and an open question.</strong> The Kirwan blowup and the toroidal model have the same Betti numbers. The natural period map between them does not extend to an isomorphism, but whether the two spaces are isomorphic in some other way is not settled there (<a href="https://arxiv.org/abs/2207.03533">Remark 1.4</a>). For <a href="degree-3.html#dp3-kirwan">cubic surfaces</a> the same authors show that the two models are not even K-equivalent. <span class="status published">published</span></p>
+<p><strong>A small map that changes intersection cohomology.</strong> The polynomials of <span class="math"><i>M̂</i></span> and <span class="math">(ℬ/Γ)<sup>*</sup></span> differ by <span class="math"><i>t</i><sup>10</sup></span>. A small map preserves intersection cohomology when its source has finite quotient singularities, and <span class="math"><i>M̂</i></span> does not (<a href="https://arxiv.org/abs/1904.08728">Remark 6.2</a>). <span class="status published">published</span></p>
+<details class="working"><summary>The three exceptional divisors</summary><p>The divisor over the chordal cubic has intersection polynomial <span class="math">1 + <i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> + 2<i>t</i><sup>6</sup> + 3<i>t</i><sup>8</sup> + 3<i>t</i><sup>10</sup> + 2<i>t</i><sup>12</sup> + 2<i>t</i><sup>14</sup> + <i>t</i><sup>16</sup> + <i>t</i><sup>18</sup></span> (Proposition 5.4, quoting Kirwan’s 1989 table). The divisors over the <span class="math">3<i>D</i><sub>4</sub></span> and <span class="math">2<i>A</i><sub>5</sub></span> cusps have Betti numbers 1, 1, 2, 3, 3, 3, 3, 2, 1, 1 and 1, 2, 3, 4, 5, 5, 4, 3, 2, 1 (Proposition 7.13). The <span class="math">3<i>D</i><sub>4</sub></span> divisor has the cohomology of <span class="math">(ℙ<sup>3</sup>)<sup>3</sup>/<i>S</i><sub>3</sub></span>. The <span class="math">2<i>A</i><sub>5</sub></span> divisor fibres over <span class="math">ℙ<sup>1</sup></span>, and its fibre has the cohomology of <span class="math">(ℙ<sup>4</sup> × ℙ<sup>4</sup>)/<i>S</i><sub>2</sub></span>. The <a href="patterns.html#blowups">blowup rule</a> turns each divisor into the change in Betti numbers, and this recovers every row of the table from the first.</p></details>
+</section>
+<section aria-labelledby="ct-stack-h" id="ct-stack">
+<h3 id="ct-stack-h">Calculation, and the quotient stack</h3>
+<p>The memoir computes the equivariant series of the semistable cubics up to degree 10, which is all that Poincaré duality needs. It is <span class="math">1 + <i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> + 3<i>t</i><sup>6</sup> + 5<i>t</i><sup>8</sup> + 6<i>t</i><sup>10</sup></span> (<a href="https://arxiv.org/abs/1904.08728">Proposition 3.5</a>). <span class="status published">published</span></p>
+<p>For this entry the full Kirwan stratification of <span class="math">ℙ<sup>34</sup></span> was run from the weights of <span class="math">Sym<sup>3</sup> ℂ<sup>5</sup></span> alone. It agrees with the published terms and gives the whole series of the K-moduli stack <span class="math">ℳ</span>:</p>
+<p class="formula"><span class="math"><i>P</i><sub><i>t</i></sub>(ℳ) = <i>I</i><i>P</i><sub><i>t</i></sub>(<i>M</i><sup>GIT</sup>) + <i>t</i><sup>8</sup>(1 + <i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> − <i>t</i><sup>8</sup> − <i>t</i><sup>10</sup> − <i>t</i><sup>12</sup>)/((1 − <i>t</i><sup>4</sup>)(1 − <i>t</i><sup>6</sup>))</span></p>
+<p><span class="status deduction">deduction</span> The first correction is in degree 8. In the range the memoir uses, it comes only from the <span class="math">3<i>D</i><sub>4</sub></span> point (Remark 5.7).</p>
+<details class="working"><summary>From the stack to the Kirwan blowup</summary><p>Kirwan’s method blows up the polystable orbits with infinite stabiliser, largest first: the chordal cubic with stabiliser <span class="math">PGL<sub>2</sub></span>, the <span class="math">3<i>D</i><sub>4</sub></span> cubic with a two-dimensional torus, then the <span class="math">2<i>A</i><sub>5</sub></span> cubics with <span class="math">ℂ<sup>*</sup></span>. Up to degree 10 the three main terms are <span class="math"><i>t</i><sup>2</sup> + <i>t</i><sup>4</sup> + 2<i>t</i><sup>6</sup> + 2<i>t</i><sup>8</sup> + 3<i>t</i><sup>10</sup></span>, <span class="math"><i>t</i><sup>2</sup> + <i>t</i><sup>4</sup> + 2<i>t</i><sup>6</sup> + 3<i>t</i><sup>8</sup> + 4<i>t</i><sup>10</sup></span> and <span class="math"><i>t</i><sup>2</sup> + 2<i>t</i><sup>4</sup> + 3<i>t</i><sup>6</sup> + 4<i>t</i><sup>8</sup> + 5<i>t</i><sup>10</sup></span>. The newly unstable strata remove <span class="math"><i>t</i><sup>8</sup> + 2<i>t</i><sup>10</sup></span> and <span class="math"><i>t</i><sup>10</sup></span> from the last two. The sum is <span class="math">1 + 4<i>t</i><sup>2</sup> + 6<i>t</i><sup>4</sup> + 10<i>t</i><sup>6</sup> + 13<i>t</i><sup>8</sup> + 15<i>t</i><sup>10</sup></span> (<a href="https://arxiv.org/abs/1904.08728">§4.4</a>).</p></details>
+</section>
+<section aria-labelledby="ct-stable-h" id="ct-stable">
+<h3 id="ct-stable-h">The class of the stable locus</h3>
+<p>The stable locus <span class="math"><i>M</i><sup>s</sup></span> is <span class="math"><i>M</i><sup>GIT</sup></span> without the curve <span class="math">𝒯</span> and the <span class="math">3<i>D</i><sub>4</sub></span> point. The stalk of the intersection complex is <span class="math">1 + <i>q</i><sup>2</sup> + <i>q</i><sup>4</sup></span> all along <span class="math">𝒯</span>, including the chordal cubic, and <span class="math">1 + <i>q</i><sup>2</sup> + <i>q</i><sup>3</sup></span> at the <span class="math">3<i>D</i><sub>4</sub></span> point, where <span class="math"><i>q</i></span> stands for <span class="math"><i>t</i><sup>2</sup></span> and for the class of the affine line. Subtracting both contributions leaves the class with compact supports:</p>
+<p class="formula"><span class="math">[<i>M</i><sup>s</sup>] = −1 + <i>q</i><sup>3</sup> + 3<i>q</i><sup>4</sup> + 4<i>q</i><sup>5</sup> + 4<i>q</i><sup>6</sup> + 3<i>q</i><sup>7</sup> + 2<i>q</i><sup>8</sup> + <i>q</i><sup>9</sup> + <i>q</i><sup>10</sup></span></p>
+<p>This is an E-polynomial, with Euler characteristic 18. <span class="status deduction">deduction</span> The term −1 is an odd class. It appears because the boundary has two connected components, so <span class="math"><i>H</i><sup>1</sup><sub><i>c</i></sub>(<i>M</i><sup>s</sup>)</span> is not zero. For del Pezzo surfaces the boundary is connected and no such term occurs. Betti numbers would follow if no other classes cancel, which has not been checked.</p>
+<details class="working"><summary>Two independent checks</summary><p>The first starts from the ball quotient. The period map identifies <span class="math"><i>M</i><sup>s</sup></span> with <span class="math">ℬ/Γ</span> minus the hyperelliptic divisor. Removing the two cusps from <span class="math">(ℬ/Γ)<sup>*</sup></span> gives <span class="math">[ℬ/Γ] = −1 + <i>q</i> + <i>q</i><sup>2</sup> + 3<i>q</i><sup>3</sup> + 5<i>q</i><sup>4</sup> + 7<i>q</i><sup>5</sup> + 6<i>q</i><sup>6</sup> + 5<i>q</i><sup>7</sup> + 3<i>q</i><sup>8</sup> + 2<i>q</i><sup>9</sup> + <i>q</i><sup>10</sup></span>, and subtracting the space of twelve stable points gives the formula above. The second starts from the stack series and removes the closed orbits with infinite stabiliser and the orbits that specialise to them. It uses no input from the memoir’s Betti numbers, and gives the same class.</p></details>
+</section>
+<section aria-labelledby="ct-question-h" id="ct-question">
+<h3 id="ct-question-h">Comparison with surfaces</h3>
+<p>The chordal cubic plays the part of the double conic in <a href="degree-2.html#dp2-compact">degree two</a>. Both are built from a rational normal curve, both have stabiliser <span class="math">PGL<sub>2</sub></span>, and in both cases the exceptional divisor is a space of unordered points on <span class="math">ℙ<sup>1</sup></span>: eight for the double conic and twelve for the chordal cubic. These divisors correspond to hyperelliptic curves of genus three and five.</p>
+<p class="exploratory"><strong>Exploratory.</strong> The two intersection polynomials factor as <span class="math">(1 + <i>q</i>)(1 + <i>q</i><sup>2</sup>)<sup>2</sup></span> and <span class="math">(1 + <i>q</i>)(1 + <i>q</i><sup>2</sup> + <i>q</i><sup>4</sup>)<sup>2</sup></span>. They are the second and third members of a family with a rational generating function, set out on the <a href="patterns.html#binary">patterns page</a>. <span class="status deduction">deduction</span></p>
+</section>
+<section aria-labelledby="ct-sources-h" id="ct-sources">
+<h3 id="ct-sources-h">Sources</h3>
+<ol class="sources">
+<li>S. Casalaina-Martin, S. Grushevsky, K. Hulek, R. Laza, <a href="https://arxiv.org/abs/1904.08728">Cohomology of the moduli space of cubic threefolds and its smooth models</a>, Mem. Amer. Math. Soc. 282 (2023), no. 1395. Used: Theorems 1.1, 2.2, 2.4 and 2.5, Propositions 3.5, 5.4–5.6 and 7.13, Remarks 5.7 and 6.2, §4.4. Read in the arXiv version of February 2020. <span class="status published">published</span></li>
+<li>D. Allcock, <a href="https://doi.org/10.1090/S1056-3911-02-00313-2">The moduli space of cubic threefolds</a>, J. Algebraic Geom. 12 (2003), 201–223. Used as reported in source 1. <span class="status published">published</span></li>
+<li>Y. Liu, C. Xu, <a href="https://arxiv.org/abs/1706.01933">K-stability of cubic threefolds</a>, Duke Math. J. 168 (2019), 2029–2073. Used: Theorem 1.1 and Corollary 1.2. <span class="status published">published</span></li>
+<li>D. Allcock, J. A. Carlson, D. Toledo, <a href="https://arxiv.org/abs/math/0608287">The moduli space of cubic threefolds as a ball quotient</a>, Mem. Amer. Math. Soc. 209 (2011), no. 985. Used as reported in source 1. <span class="status published">published</span></li>
+<li>E. Looijenga, R. Swierstra, <a href="https://arxiv.org/abs/math/0608279">The period map for cubic threefolds</a>, Compositio Math. 143 (2007), 1037–1049. Used as reported in source 1. <span class="status published">published</span></li>
+<li>S. Casalaina-Martin, S. Grushevsky, K. Hulek, R. Laza, <a href="https://arxiv.org/abs/2207.03533">Non-isomorphic smooth compactifications of the moduli space of cubic surfaces</a>, Nagoya Math. J. 254 (2024), 315–365. Used: Remark 1.4. <span class="status published">published</span></li>
+<li>O. Tommasi, <a href="https://arxiv.org/abs/1311.2497">Stable cohomology of spaces of non-singular hypersurfaces</a>, Adv. Math. 265 (2014). Used: main theorem and corollary. <span class="status published">published</span></li>
+<li>C. A. M. Peters, J. H. M. Steenbrink, <a href="https://arxiv.org/abs/math/0112093">Degeneration of the Leray spectral sequence for certain geometric quotients</a>, Mosc. Math. J. 3 (2003), 1085–1095. <span class="status published">published</span></li>
+<li>M. Yokoyama, Stability of cubic 3-folds, Tokyo J. Math. 25 (2002), 85–105. Not read here; used as reported in source 1. <span class="status published">published</span></li>
+<li>F. Kirwan, <a href="https://doi.org/10.1215/S0012-7094-89-05804-3">Moduli spaces of degree <i>d</i> hypersurfaces in ℙ<sub><i>n</i></sub></a>, Duke Math. J. 58 (1989). Not read here; used for twelve points on a line, as reported in source 1. <span class="status published">published</span></li>
+<li>E. Looijenga, Compactifications defined by arrangements I: the ball quotient case, Duke Math. J. 118 (2003), 151–187. Used as reported in source 1. <span class="status published">published</span></li>
+<li>F. Kirwan, <i>Cohomology of Quotients in Symplectic and Algebraic Geometry</i> (1984); Partial desingularisations of quotients of nonsingular varieties and their Betti numbers, Ann. of Math. 122 (1985); Rational intersection cohomology of quotient varieties, Invent. Math. 86 (1986). The method used throughout. <span class="status published">published</span></li>
+</ol>
+</section>
+  <nav class="pager" aria-label="Entries"><a href="cubics.html"><span>Back to</span>Cubic hypersurfaces</a><a href="patterns.html"><span>Next</span>Patterns</a></nav>
+  </article>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>Dominic Bunnett · draft of December 2026</span>
+    <nav aria-label="Site"><a href="../index.html">Home</a><a href="../research.html">Research</a><a href="../trough/">The Trough</a></nav>
+  </div>
+</footer>
+</body>
+</html>
