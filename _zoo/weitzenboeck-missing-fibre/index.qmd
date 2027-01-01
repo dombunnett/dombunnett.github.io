@@ -1,0 +1,60 @@
+---
+title: "Weitzenböck's theorem and the missing fibre"
+description: "A proof that linear additive-group actions have finitely generated invariant rings in every characteristic, using a vector bundle over the punctured plane."
+order: 25
+# Publication date (YYYY-MM-DD), shown on the cage. Set it to the day you publish.
+date: 2027-01-01
+categories: [Invariant theory, Non-reductive groups, Finite generation]
+---
+
+## Phenomenon
+
+Let $k$ be any field and let $\mathbb G_{a,k}$ act linearly on a finite-dimensional vector space $V$. Then $k[V]^{\mathbb G_{a,k}}$ is finitely generated over $k$. In characteristic zero this is Weitzenböck's theorem [@weitzenbock1932]; the general case is proved in @bunnett2026. In particular, the affine categorical quotient is of finite type.
+
+The proof constructs an $\mathrm{SL}_2$-equivariant vector bundle over the punctured plane with fibre $V$. The original $\mathbb G_a$ is the stabiliser of the point $e_1=(1,0)$ and acts on the fibre over it by the given representation. The bundle extends over the origin to an $\mathrm{SL}_2$-equivariant vector bundle on the plane, whose total space is affine. This reduces the statement to finite generation for the reductive group $\mathrm{SL}_2$.
+
+## Setup
+
+In Seshadri's characteristic-zero proof [@seshadri1962], the given representation extends from the upper unitriangular subgroup $U\simeq\mathbb G_a$ to $G=\mathrm{SL}_2$. This gives an equivariant isomorphism $G\times^U V\cong (G/U)\times V$, with the diagonal $G$-action, and one adds the origin to $G/U\simeq\mathbb A^2\setminus\{0\}$.
+
+In characteristic $p>0$, consider $\rho(t)=I+(t+t^p)E_{12}$ on $k^2$. Additivity of $t+t^p$ and $E_{12}^2=0$ give the group law. If $\rho$ extended along the standard $U\subset G$, conjugation by the image of $\operatorname{diag}(s,s^{-1})$ would send $\rho(t)$ to $\rho(s^2t)$. Comparing coefficients of $t$ and $t^p$ would make $E_{12}$ an eigenvector for that conjugation with both characters $s^2$ and $s^{2p}$. These characters are distinct, so $\rho$ does not extend. The construction below does not require such an extension.
+
+## Construction
+
+We may assume $k$ is algebraically closed: forming invariants commutes with the flat base change $k\subset\bar k$, and a $k$-algebra is finitely generated if it is after this base change. Put $X=\mathbb A^2_k$, $X^\circ=X\setminus\{0\}$ and $e_1=(1,0)$. Sending a matrix to its first column gives the right $U$-torsor $G\to X^\circ$. On $D(x)$ and $D(y)$, sections are obtained by completing the first column $(x,y)^{\mathsf T}$ with $(0,1/x)^{\mathsf T}$ and $(-1/y,0)^{\mathsf T}$, respectively.
+
+Form the associated space $Y^\circ=G\times^U V$, where $[gu,v]=[g,uv]$. Over either chart a section $s$ identifies $[s(z)u,v]$ with $(z,uv)$. On the overlap the two sections differ by a regular $U$-valued function. Since $U$ acts linearly on $V$, the map $Y^\circ\to X^\circ$ is a vector bundle. Left multiplication on $G$ gives the action $g'\cdot[g,v]=[g'g,v]$. The fibre over $e_1$ is $V$ via $v\mapsto[1,v]$, and $U=\operatorname{Stab}_G(e_1)$ acts there by the given representation.
+
+Let $\mathcal W^\circ$ be the sheaf of fibrewise linear functions on $Y^\circ$, and write $j:X^\circ\hookrightarrow X$. Then $\mathcal W^\circ$ is the bundle $G\times^U V^\vee$, and $Y^\circ=\operatorname{Spec}_{X^\circ}\operatorname{Sym}\mathcal W^\circ$.
+
+The extension over the origin follows @bunnett2026 [§2]. The sheaf $\mathcal W=j_*\mathcal W^\circ$ is coherent and reflexive. On the regular surface $X$, reflexive sheaves are locally free (Stacks Project, [Tag 0EBJ](https://stacks.math.columbia.edu/tag/0EBJ) and [Tag 0B3N](https://stacks.math.columbia.edu/tag/0B3N)).
+
+For the action and projection $a,\mathrm{pr}:G\times X\to X$, the linearisation over $G\times X^\circ$ is an isomorphism between the restrictions of $a^*\mathcal W$ and $\mathrm{pr}^*\mathcal W$. It and its inverse extend uniquely by Hartogs for the locally free Hom sheaves across $G\times\{0\}$. Uniqueness also gives the identity and cocycle laws on $X$ and $G\times G\times X$.
+
+Therefore the total space
+$$
+Y=\operatorname{Spec}_X\operatorname{Sym}_{\mathcal O_X}\mathcal W
+$$
+is a $G$-equivariant vector bundle extending $Y^\circ$. It is affine of finite type because it is a vector bundle over an affine base.
+
+## Proof of finite generation
+
+The added fibre has codimension two in the smooth total space $Y$, so restriction identifies $k[Y]$ with $\Gamma(Y^\circ,\mathcal O_{Y^\circ})$ $G$-equivariantly.
+
+The next step is the transfer principle [@grosshans1997; @bryant2005]. A $G$-invariant function on $Y^\circ$ restricts on the fibre over $e_1$ to a $U$-invariant polynomial. Conversely, for $f\in k[V]^U$, the rule $[g,v]\mapsto f(v)$ gives a regular $G$-invariant function. It is polynomial in each local trivialisation, and the formulas agree on the overlap because $f$ is $U$-invariant. These operations are inverse because $[g,v]=g\cdot[1,v]$. It suffices to check this on points, because $k$ is algebraically closed and everything is reduced. Thus
+$$
+k[Y]^G \;\cong\; \Gamma(Y^\circ,\mathcal O_{Y^\circ})^G
+\;\cong\; k[V]^U.
+$$
+Since $G=\mathrm{SL}_2$ is reductive, it is geometrically reductive [@haboush1975]. By Nagata's theorem [@nagata1963], applied to the affine $G$-variety $Y$, the ring $k[Y]^G$ is finitely generated, and hence so is $k[V]^U$. By the reduction above, the result holds over any field.
+
+## Outro
+
+The extension over the origin uses that the transition maps of $Y^\circ$ are linear. In [Roberts' example](../roberts/index.qmd), the $\mathbb G_a$-action on affine space is nonlinear, and the transition maps of the associated space are polynomial but not linear.
+
+In [Tevelev's example](../tevelev-additive-group-counterexample/index.qmd), the group is $\mathbb G_a^2$ and the corresponding base is $(\mathbb A^2\setminus\{0\})^2$. Its complement in $\mathbb A^4$ has codimension two, but reflexive sheaves on $\mathbb A^4$ need not be locally free. The argument above therefore does not give a vector bundle on $\mathbb A^4$.
+
+## References and related examples
+
+::: {#refs}
+:::
